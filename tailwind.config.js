@@ -24,6 +24,17 @@ module.exports = {
       borderColor: { DEFAULT: 'var(--line)' },
       ringColor: { DEFAULT: 'var(--focus)' },
       ringOffsetColor: { DEFAULT: 'var(--bg)' },
+      // Tailwind spacing steps that match the Hallmark scale read the tokens.
+      spacing: {
+        1: 'var(--space-2xs)',
+        2: 'var(--space-xs)',
+        3: 'var(--space-sm)',
+        4: 'var(--space-md)',
+        6: 'var(--space-lg)',
+        10: 'var(--space-xl)',
+        16: 'var(--space-2xl)',
+        24: 'var(--space-3xl)',
+      },
       fontFamily: {
         display: ['var(--font-display)'],
         sans: ['var(--font-body)'],

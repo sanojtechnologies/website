@@ -174,7 +174,7 @@
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-accent focus:text-accent-ink focus:font-semibold">Skip to content</a>
 
     <header class="sticky top-0 z-50 border-b border-line bg-studio backdrop-blur-lg">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <nav class="wrap py-4 flex justify-between items-center">
             <a href="#about" class="font-display text-lg font-bold text-ink tracking-tight whitespace-nowrap">Sanoj Technologies</a>
             <div class="hidden md:flex items-center space-x-8">
                 <a href="#services" class="nav-link text-muted hover:text-accent border-b-2 border-transparent hover:border-accent pb-1">Services</a>
@@ -190,7 +190,7 @@
                 </button>
             </div>
         </nav>
-        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+        <div id="mobile-menu" class="hidden md:hidden wrap pb-4">
             <a href="#services" class="block py-2 text-muted hover:text-accent">Services</a>
             <a href="#how-it-works" class="block py-2 text-muted hover:text-accent">How it works</a>
             <a href="#clients" class="block py-2 text-muted hover:text-accent">Who we help</a>
@@ -199,365 +199,303 @@
         </div>
     </header>
 
-    <main id="main">
+    <main id="main" class="home">
 
-        <section id="about" class="hero-plane min-h-[calc(100svh-4.5rem)] flex items-center scroll-mt-24">
-            <div class="container mx-auto px-6 py-16 md:py-24 text-center max-w-4xl">
-                <p class="hero-rise font-display text-4xl sm:text-5xl md:text-6xl font-bold text-ink tracking-tight mb-6">Sanoj Technologies</p>
-                <h1 class="hero-rise-delay font-display text-2xl sm:text-3xl md:text-4xl font-medium text-ink mb-5">Career coaching for tech engineers</h1>
-                <p class="hero-rise-delay-2 text-lg md:text-xl text-muted max-w-2xl mx-auto mb-10">One-on-one guidance for resumes, interviews, and the next step in your engineering career, from someone who has shipped the work.</p>
-                <div class="hero-rise-delay-2 flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27d%20like%20to%20know%20more%20about%20your%20career%20coaching%20services."
-                       target="_blank" rel="noopener noreferrer" data-cta="whatsapp-hero"
-                       aria-label="Chat on WhatsApp with Sanoj Technologies"
-                       class="btn-accent w-full sm:w-auto">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
-                        Chat on WhatsApp
-                    </a>
-                    <a href="#services" class="btn-ghost w-full sm:w-auto">
-                        Explore services
-                    </a>
+        <section id="about" class="hero scroll-mt-24">
+            <div class="wrap">
+                <div class="intro">
+                    <h1 class="intro-title rise">Career coaching for tech engineers</h1>
+                    <div class="intro-side rise-delay">
+                        <p class="intro-lede">One-on-one guidance for resumes, interviews, and the next step in your engineering career, from someone who has shipped the work.</p>
+                        <div class="intro-actions">
+                            <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27d%20like%20to%20know%20more%20about%20your%20career%20coaching%20services."
+                               target="_blank" rel="noopener noreferrer" data-cta="whatsapp-hero"
+                               aria-label="Chat on WhatsApp with Sanoj Technologies"
+                               class="btn-accent">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+                                Chat on WhatsApp
+                            </a>
+                            <a href="#services" class="btn-ghost">Explore services</a>
+                        </div>
+                    </div>
+                </div>
+                <ol class="pkg-index rise-delay-2">
+                    <li class="pkg-row">
+                        <h2 class="pkg-name">Resume &amp; LinkedIn Optimization</h2>
+                        <p class="pkg-line">Make your profile read like the engineer hiring managers want to interview.</p>
+                        <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Resume%20%26%20LinkedIn%20Optimization."
+                           target="_blank" rel="noopener noreferrer" data-cta="service-resume"
+                           aria-label="Ask about this package: Resume &amp; LinkedIn Optimization on WhatsApp"
+                           class="pkg-ask">Ask about this package</a>
+                    </li>
+                    <li class="pkg-row">
+                        <h2 class="pkg-name">Mock Interview Prep</h2>
+                        <p class="pkg-line">Practice the real conversation before the offer depends on it.</p>
+                        <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Mock%20Interview%20Prep."
+                           target="_blank" rel="noopener noreferrer" data-cta="service-interview"
+                           aria-label="Ask about this package: Mock Interview Prep on WhatsApp"
+                           class="pkg-ask">Ask about this package</a>
+                    </li>
+                    <li class="pkg-row">
+                        <h2 class="pkg-name">Ongoing Career Coaching</h2>
+                        <p class="pkg-line">A working partnership for promotions, transitions, and longer arcs.</p>
+                        <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Ongoing%20Career%20Coaching."
+                           target="_blank" rel="noopener noreferrer" data-cta="service-coaching"
+                           aria-label="Ask about this package: Ongoing Career Coaching on WhatsApp"
+                           class="pkg-ask">Ask about this package</a>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="services" class="block scroll-mt-24">
+            <div class="wrap">
+                <div class="head-split">
+                    <h2 class="sec-title">Services</h2>
+                    <p class="sec-lead">Three focused packages for tech professionals. Each one is hands-on: you leave with artefacts and a clear next move, not generic advice.</p>
+                </div>
+                <div class="svc-grid">
+                    <div class="svc-col">
+                        <h3 class="svc-title">Resume &amp; LinkedIn Optimization</h3>
+                        <ul class="svc-list">
+                            <li>Discovery call to clarify target roles and strengths</li>
+                            <li>Resume rewrite shaped for tech hiring and ATS screening</li>
+                            <li>LinkedIn refresh covering headline, About, and experience</li>
+                            <li>Revisions until you have a version you are ready to send</li>
+                        </ul>
+                        <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Resume%20%26%20LinkedIn%20Optimization."
+                           target="_blank" rel="noopener noreferrer" data-cta="service-resume-details"
+                           aria-label="Ask about this package: Resume &amp; LinkedIn Optimization on WhatsApp"
+                           class="svc-ask">Ask about this package</a>
+                    </div>
+                    <div class="svc-col">
+                        <h3 class="svc-title">Mock Interview Prep</h3>
+                        <ul class="svc-list">
+                            <li>Briefing on the role and company before we practice</li>
+                            <li>Timed mock interviews tailored to the role</li>
+                            <li>Clear written feedback after each session</li>
+                            <li>Focus areas to carry into your next real interviews</li>
+                        </ul>
+                        <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Mock%20Interview%20Prep."
+                           target="_blank" rel="noopener noreferrer" data-cta="service-interview-details"
+                           aria-label="Ask about this package: Mock Interview Prep on WhatsApp"
+                           class="svc-ask">Ask about this package</a>
+                    </div>
+                    <div class="svc-col">
+                        <h3 class="svc-title">Ongoing Career Coaching</h3>
+                        <ul class="svc-list">
+                            <li>Clarify goals and a practical path forward</li>
+                            <li>Regular sessions with agendas that match where you are</li>
+                            <li>Between-session actions you can apply at work</li>
+                            <li>Check-ins as your promotion or transition plan unfolds</li>
+                        </ul>
+                        <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Ongoing%20Career%20Coaching."
+                           target="_blank" rel="noopener noreferrer" data-cta="service-coaching-details"
+                           aria-label="Ask about this package: Ongoing Career Coaching on WhatsApp"
+                           class="svc-ask">Ask about this package</a>
+                    </div>
+                </div>
+                <p class="note">Also available on request: personality assessments (DISC/MBTI), soft-skills workshops, and portfolio or project reviews.</p>
+            </div>
+        </section>
+
+        <section id="edge" class="band scroll-mt-24">
+            <div class="wrap edge">
+                <h2 class="edge-title">Our edge</h2>
+                <p class="edge-claim">Practical guidance that speaks the language of tech, not generic coaching templates.</p>
+                <div class="edge-more">
+                    <p>Deep hands-on experience in software development and cloud architecture, paired with a structured approach to career development.</p>
+                    <p>Our mission is simple: help individuals navigate their professional journey with confidence and purpose.</p>
                 </div>
             </div>
         </section>
 
-        <div class="container mx-auto px-6 py-12">
-
-        <section id="services" class="text-center mb-24 scroll-mt-24">
-            <h2 class="section-title">Services</h2>
-            <p class="section-lead">Three focused packages for tech professionals. Each one is hands-on: you leave with artefacts and a clear next move, not generic advice.</p>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto text-left">
-                <article class="surface-card flex flex-col p-8">
-                    <h3 class="font-display text-xl font-bold text-ink mb-3">Resume &amp; LinkedIn Optimization</h3>
-                    <p class="text-muted mb-5">Make your profile read like the engineer hiring managers want to interview.</p>
-                    <ul class="space-y-2 text-ink flex-1 mb-6 list-disc list-inside">
-                        <li>Discovery call to clarify target roles and strengths</li>
-                        <li>Resume rewrite shaped for tech hiring and ATS screening</li>
-                        <li>LinkedIn refresh covering headline, About, and experience</li>
-                        <li>Revisions until you have a version you are ready to send</li>
-                    </ul>
-                    <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Resume%20%26%20LinkedIn%20Optimization."
-                       target="_blank" rel="noopener noreferrer" data-cta="service-resume"
-                       class="link-accent font-semibold inline-flex items-center gap-2">
-                        Ask about this package
-                    </a>
-                </article>
-
-                <article class="surface-card flex flex-col p-8">
-                    <h3 class="font-display text-xl font-bold text-ink mb-3">Mock Interview Prep</h3>
-                    <p class="text-muted mb-5">Practice the real conversation before the offer depends on it.</p>
-                    <ul class="space-y-2 text-ink flex-1 mb-6 list-disc list-inside">
-                        <li>Briefing on the role and company before we practice</li>
-                        <li>Timed mock interviews tailored to the role</li>
-                        <li>Clear written feedback after each session</li>
-                        <li>Focus areas to carry into your next real interviews</li>
-                    </ul>
-                    <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Mock%20Interview%20Prep."
-                       target="_blank" rel="noopener noreferrer" data-cta="service-interview"
-                       class="link-accent font-semibold inline-flex items-center gap-2">
-                        Ask about this package
-                    </a>
-                </article>
-
-                <article class="surface-card flex flex-col p-8">
-                    <h3 class="font-display text-xl font-bold text-ink mb-3">Ongoing Career Coaching</h3>
-                    <p class="text-muted mb-5">A working partnership for promotions, transitions, and longer arcs.</p>
-                    <ul class="space-y-2 text-ink flex-1 mb-6 list-disc list-inside">
-                        <li>Clarify goals and a practical path forward</li>
-                        <li>Regular sessions with agendas that match where you are</li>
-                        <li>Between-session actions you can apply at work</li>
-                        <li>Check-ins as your promotion or transition plan unfolds</li>
-                    </ul>
-                    <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27m%20interested%20in%20Ongoing%20Career%20Coaching."
-                       target="_blank" rel="noopener noreferrer" data-cta="service-coaching"
-                       class="link-accent font-semibold inline-flex items-center gap-2">
-                        Ask about this package
-                    </a>
-                </article>
-            </div>
-
-            <p class="mt-10 text-muted max-w-2xl mx-auto">Also available on request: personality assessments (DISC/MBTI), soft-skills workshops, and portfolio or project reviews.</p>
-        </section>
-
-        <section id="how-it-works" class="text-center mb-24 scroll-mt-24">
-            <h2 class="section-title">How it works</h2>
-            <p class="section-lead">No forms, no waiting list. Three clear steps from first message to coaching.</p>
-            <ol class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto text-left list-none">
-                <li class="border-t-2 border-accent pt-5">
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">1. Message on WhatsApp</h3>
-                    <p class="text-muted">Tell us where you are in your career and what you want next: a stronger resume, interview practice, or a longer coaching plan.</p>
-                </li>
-                <li class="border-t-2 border-accent pt-5">
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">2. Short discovery chat</h3>
-                    <p class="text-muted">A free 15-20 minute call to check fit, answer questions, and agree what to work on first. No obligation to continue.</p>
-                </li>
-                <li class="border-t-2 border-accent pt-5">
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">3. Coaching sessions</h3>
-                    <p class="text-muted">One-on-one sessions online for resume and LinkedIn work, mock interviews, or ongoing guidance, with clear next steps after each meeting.</p>
-                </li>
-            </ol>
-            <div class="mt-12">
+        <section id="how-it-works" class="block scroll-mt-24">
+            <div class="wrap">
+                <div class="head-split">
+                    <h2 class="sec-title">How it works</h2>
+                    <p class="sec-lead">No forms, no waiting list. Three clear steps from first message to coaching.</p>
+                </div>
+                <ol class="steps">
+                    <li class="step">
+                        <h3 class="step-title">Message on WhatsApp</h3>
+                        <p>Tell us where you are in your career and what you want next: a stronger resume, interview practice, or a longer coaching plan.</p>
+                    </li>
+                    <li class="step">
+                        <h3 class="step-title">Short discovery chat</h3>
+                        <p>A free 15-20 minute call to check fit, answer questions, and agree what to work on first. No obligation to continue.</p>
+                    </li>
+                    <li class="step">
+                        <h3 class="step-title">Coaching sessions</h3>
+                        <p>One-on-one sessions online for resume and LinkedIn work, mock interviews, or ongoing guidance, with clear next steps after each meeting.</p>
+                    </li>
+                </ol>
                 <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27d%20like%20to%20know%20more%20about%20your%20career%20coaching%20services."
                    target="_blank" rel="noopener noreferrer" data-cta="whatsapp-how-it-works"
                    aria-label="Start with WhatsApp: message Sanoj Technologies"
-                   class="btn-accent">
+                   class="btn-accent steps-action">
                     Start with WhatsApp
                 </a>
             </div>
         </section>
 
-        <section id="clients" class="mb-24 scroll-mt-24">
-            <h2 class="section-title text-center">Who we help</h2>
-            <p class="section-lead text-center">Built for people writing code and for teams that hire them.</p>
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start max-w-4xl mx-auto">
-                <div>
-                    <h3 class="font-display text-2xl font-bold text-ink mb-4">For individuals</h3>
-                    <ul class="space-y-4 text-muted">
-                        <li class="border-l-2 border-accent pl-4">Recent computer science and engineering graduates.</li>
-                        <li class="border-l-2 border-accent pl-4">Junior to mid-level software developers seeking advancement.</li>
-                        <li class="border-l-2 border-accent pl-4">Professionals transitioning into specialized tech roles like cloud.</li>
-                    </ul>
+        <section id="clients" class="block block-tight scroll-mt-24">
+            <div class="wrap">
+                <div class="head-split">
+                    <h2 class="sec-title">Who we help</h2>
+                    <p class="sec-lead">Built for people writing code and for teams that hire them.</p>
                 </div>
-                <div>
-                    <h3 class="font-display text-2xl font-bold text-ink mb-4">For organizations</h3>
-                    <p class="text-sm font-semibold text-accent mb-3">Launching soon</p>
-                    <p class="text-muted mb-4">We are opening our coaching programs to engineering teams: team workshops, hiring and interview support, and cloud upskilling, built on the same hands-on approach we use with individuals.</p>
+                <table class="fit" id="proof">
+                    <caption class="fit-caption">Anonymised examples of the progress clients work toward. Outcomes vary, and we never guarantee a hire.</caption>
+                    <thead>
+                        <tr><th scope="col">For individuals</th><th scope="col">Results we aim for</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="fit-who">Recent computer science and engineering graduates.</td><td><h3 class="fit-title">First role after campus</h3><p>Recent graduates who tighten their resume narrative and rehearse interviews before applying at scale.</p></td></tr>
+                        <tr><td class="fit-who">Junior to mid-level software developers seeking advancement.</td><td><h3 class="fit-title">Ready for the next level</h3><p>Junior and mid-level engineers preparing for senior-scope interviews with sharper stories and signal.</p></td></tr>
+                        <tr><td class="fit-who">Professionals transitioning into specialized tech roles like cloud.</td><td><h3 class="fit-title">Specialised transitions</h3><p>Professionals moving into cloud or other specialised tracks with a clearer profile and practice plan.</p></td></tr>
+                    </tbody>
+                </table>
+                <div class="org">
+                    <h3 class="org-title">For organizations</h3>
+                    <div class="org-body">
+                        <p class="org-status">Launching soon</p>
+                        <p>We are opening our coaching programs to engineering teams: team workshops, hiring and interview support, and cloud upskilling, built on the same hands-on approach we use with individuals.</p>
+                    </div>
                     <a href="mailto:contact@sanojtechnologies.com?subject=Corporate%20programs%20-%20register%20interest"
                        data-cta="corporate-interest"
-                       class="link-accent font-semibold inline-flex items-center gap-2">
+                       class="link-accent org-link">
                         Register your interest
                     </a>
                 </div>
             </div>
         </section>
 
-        <section id="edge" class="text-center border border-line bg-edge py-14 px-6 rounded-2xl mb-24 scroll-mt-24">
-            <h2 class="font-display text-3xl font-bold text-ink mb-4">Our edge</h2>
-            <p class="text-lg text-muted max-w-3xl mx-auto mb-6">Deep hands-on experience in software development and cloud architecture, paired with a structured approach to career development. Practical guidance that speaks the language of tech, not generic coaching templates.</p>
-            <p class="text-muted max-w-2xl mx-auto">Our mission is simple: help individuals navigate their professional journey with confidence and purpose.</p>
-        </section>
-
-        <section id="proof" class="mb-24 scroll-mt-24">
-            <h2 class="section-title text-center">Results we aim for</h2>
-            <p class="section-lead text-center">Anonymised examples of the progress clients work toward. Outcomes vary, and we never guarantee a hire.</p>
-            <ul class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto text-left list-none">
-                <li class="border-t-2 border-accent pt-5">
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">First role after campus</h3>
-                    <p class="text-muted">Recent graduates who tighten their resume narrative and rehearse interviews before applying at scale.</p>
-                </li>
-                <li class="border-t-2 border-accent pt-5">
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">Ready for the next level</h3>
-                    <p class="text-muted">Junior and mid-level engineers preparing for senior-scope interviews with sharper stories and signal.</p>
-                </li>
-                <li class="border-t-2 border-accent pt-5">
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">Specialised transitions</h3>
-                    <p class="text-muted">Professionals moving into cloud or other specialised tracks with a clearer profile and practice plan.</p>
-                </li>
-            </ul>
-        </section>
-
-        <section id="faq" class="mb-24 scroll-mt-24">
-            <h2 class="section-title text-center">FAQ</h2>
-            <p class="section-lead text-center">Straight answers before you message us.</p>
-            <div class="max-w-3xl mx-auto text-left space-y-8">
-                <div>
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">How much does it cost?</h3>
-                    <p class="text-muted">Packages are scoped to your goals. We share clear pricing after the free discovery chat. No surprise invoices.</p>
+        <section id="apps" class="block scroll-mt-24">
+            <div class="wrap">
+                <div class="head-split">
+                    <h2 class="sec-title">Our apps</h2>
+                    <p class="sec-lead">Beyond coaching, we design and ship our own Android apps and games. Every one works offline with no account and no sign-up.</p>
                 </div>
-                <div>
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">Are sessions online?</h3>
-                    <p class="text-muted">Yes. Coaching and mocks run online. Session length depends on the package we agree together.</p>
-                </div>
-                <div>
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">Which languages do you support?</h3>
-                    <p class="text-muted">English and Tamil.</p>
-                </div>
-                <div>
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">Do I have to continue after the discovery chat?</h3>
-                    <p class="text-muted">No. The discovery chat is free and obligation-free. We only continue if it is a clear fit for both sides.</p>
-                </div>
-                <div>
-                    <h3 class="font-display text-xl font-bold text-ink mb-2">How do I get started?</h3>
-                    <p class="text-muted">Message us on WhatsApp with a short note about where you are and what you want next. We will take it from there.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="apps" class="text-center mb-24 scroll-mt-24">
-            <h2 class="section-title">Our apps</h2>
-            <p class="section-lead">Beyond coaching, we design and ship our own Android apps and games. Every one works offline with no account and no sign-up.</p>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto text-left">
-                <article class="surface-card flex flex-col p-8">
-                    <div class="flex items-center gap-4 mb-4">
-                        <img src="offline-compressor/press/icon-128.png" alt="" width="48" height="48" loading="lazy" class="w-12 h-12 shrink-0 rounded-xl">
-                        <div>
-                            <h3 class="font-display text-xl font-bold text-ink">Offline PDF &amp; Photo Compressor</h3>
-                            <p class="text-sm text-muted mt-1">Tools for Android</p>
-                        </div>
-                    </div>
-                    <p class="text-muted mb-6 flex-1">Shrink photos and PDFs to an exact size, like 200&nbsp;KB for a job portal or a PDF small enough to email, right on your phone. Your files never leave the device.</p>
-                    <div class="flex flex-wrap gap-x-6 gap-y-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.pocket_compress&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
+                <ul class="apps">
+                <li class="app">
+                    <img src="offline-compressor/press/icon-128.png" alt="" width="56" height="56" loading="lazy" class="app-icon">
+                    <div class="app-body">
+                        <h3 class="app-name">Offline PDF &amp; Photo Compressor</h3>
+                        <p class="app-kind">Tools for Android</p>
+                        <p class="app-line">Shrink photos and PDFs to an exact size, like 200&nbsp;KB for a job portal or a PDF small enough to email, right on your phone. Your files never leave the device.</p>
+                        <p class="app-links"><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.pocket_compress&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
                            target="_blank" rel="noopener noreferrer" data-cta="app-pdf-compressor"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            View on Google Play
-                        </a>
-                        <a href="offline-compressor/press/" data-cta="app-offline-compressor-press"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            Press kit
-                        </a>
+                           class="link-accent">View on Google Play</a><a href="offline-compressor/press/" data-cta="app-offline-compressor-press" class="link-accent">Press kit</a></p>
                     </div>
-                </article>
-
-                <article class="surface-card flex flex-col p-8">
-                    <div class="flex items-center gap-4 mb-4">
-                        <img src="minutely/press/icon-128.png" alt="" width="48" height="48" loading="lazy" class="w-12 h-12 shrink-0 rounded-xl">
-                        <div>
-                            <h3 class="font-display text-xl font-bold text-ink">Minutely: AI Notes &amp; MOM Maker</h3>
-                            <p class="text-sm text-muted mt-1">Productivity for Android</p>
-                        </div>
-                    </div>
-                    <p class="text-muted mb-6 flex-1">Record a meeting, lecture or interview and get a transcript, speaker labels and minutes with action items, all on your phone, with no account.</p>
-                    <div class="flex flex-wrap gap-x-6 gap-y-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.minutely&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
+                </li>
+                <li class="app">
+                    <img src="minutely/press/icon-128.png" alt="" width="56" height="56" loading="lazy" class="app-icon">
+                    <div class="app-body">
+                        <h3 class="app-name">Minutely: AI Notes &amp; MOM Maker</h3>
+                        <p class="app-kind">Productivity for Android</p>
+                        <p class="app-line">Record a meeting, lecture or interview and get a transcript, speaker labels and minutes with action items, all on your phone, with no account.</p>
+                        <p class="app-links"><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.minutely&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
                            target="_blank" rel="noopener noreferrer" data-cta="app-minutely"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            View on Google Play
-                        </a>
-                        <a href="minutely/press/" data-cta="app-minutely-press"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            Press kit
-                        </a>
+                           class="link-accent">View on Google Play</a><a href="minutely/press/" data-cta="app-minutely-press" class="link-accent">Press kit</a></p>
                     </div>
-                </article>
-
-                <article class="surface-card flex flex-col p-8">
-                    <div class="flex items-center gap-4 mb-4">
-                        <img src="sortlock/press/icon-128.png" alt="" width="48" height="48" loading="lazy" class="w-12 h-12 shrink-0 rounded-xl">
-                        <div>
-                            <h3 class="font-display text-xl font-bold text-ink">Sortlock: Ball Sort Puzzle</h3>
-                            <p class="text-sm text-muted mt-1">Puzzle game for Android</p>
-                        </div>
-                    </div>
-                    <p class="text-muted mb-6 flex-1">Sort colored balls into vials and crack color and order locks. A solver checks every level, so every one can be won. There is one daily puzzle, the same for everyone.</p>
-                    <div class="flex flex-wrap gap-x-6 gap-y-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.sortlock&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
+                </li>
+                <li class="app">
+                    <img src="sortlock/press/icon-128.png" alt="" width="56" height="56" loading="lazy" class="app-icon">
+                    <div class="app-body">
+                        <h3 class="app-name">Sortlock: Ball Sort Puzzle</h3>
+                        <p class="app-kind">Puzzle game for Android</p>
+                        <p class="app-line">Sort colored balls into vials and crack color and order locks. A solver checks every level, so every one can be won. There is one daily puzzle, the same for everyone.</p>
+                        <p class="app-links"><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.sortlock&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
                            target="_blank" rel="noopener noreferrer" data-cta="app-sortlock"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            View on Google Play
-                        </a>
-                        <a href="sortlock/press/" data-cta="app-sortlock-press"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            Press kit
-                        </a>
+                           class="link-accent">View on Google Play</a><a href="sortlock/press/" data-cta="app-sortlock-press" class="link-accent">Press kit</a></p>
                     </div>
-                </article>
-
-                <article class="surface-card flex flex-col p-8">
-                    <div class="flex items-center gap-4 mb-4">
-                        <img src="daily-clear/press/icon-128.png" alt="" width="48" height="48" loading="lazy" class="w-12 h-12 shrink-0 rounded-xl">
-                        <div>
-                            <h3 class="font-display text-xl font-bold text-ink">Daily Clear</h3>
-                            <p class="text-sm text-muted mt-1">Puzzle game for Android</p>
-                        </div>
-                    </div>
-                    <p class="text-muted mb-6 flex-1">One block puzzle a day, with every piece on show from the start. Place them all and leave the board empty. Each puzzle is built backwards, so a solution always exists.</p>
-                    <div class="flex flex-wrap gap-x-6 gap-y-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.dailyclear&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
+                </li>
+                <li class="app">
+                    <img src="daily-clear/press/icon-128.png" alt="" width="56" height="56" loading="lazy" class="app-icon">
+                    <div class="app-body">
+                        <h3 class="app-name">Daily Clear</h3>
+                        <p class="app-kind">Puzzle game for Android</p>
+                        <p class="app-line">One block puzzle a day, with every piece on show from the start. Place them all and leave the board empty. Each puzzle is built backwards, so a solution always exists.</p>
+                        <p class="app-links"><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.dailyclear&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
                            target="_blank" rel="noopener noreferrer" data-cta="app-dailyclear"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            View on Google Play
-                        </a>
-                        <a href="daily-clear/press/" data-cta="app-daily-clear-press"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            Press kit
-                        </a>
+                           class="link-accent">View on Google Play</a><a href="daily-clear/press/" data-cta="app-daily-clear-press" class="link-accent">Press kit</a></p>
                     </div>
-                </article>
-
-                <article class="surface-card flex flex-col p-8">
-                    <div class="flex items-center gap-4 mb-4">
-                        <img src="storm-cloud/press/icon-128.png" alt="" width="48" height="48" loading="lazy" class="w-12 h-12 shrink-0 rounded-xl">
-                        <div>
-                            <h3 class="font-display text-xl font-bold text-ink">Storm Cloud: Chain Lightning</h3>
-                            <p class="text-sm text-muted mt-1">Action game for Android</p>
-                        </div>
-                    </div>
-                    <p class="text-muted mb-6 flex-1">Steer a storm cloud with one thumb and chain lightning through swarms of invaders. Quick four-minute runs, bosses with weak spots, and no purchases or energy timers.</p>
-                    <div class="flex flex-wrap gap-x-6 gap-y-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.stormcloud&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
+                </li>
+                <li class="app">
+                    <img src="storm-cloud/press/icon-128.png" alt="" width="56" height="56" loading="lazy" class="app-icon">
+                    <div class="app-body">
+                        <h3 class="app-name">Storm Cloud: Chain Lightning</h3>
+                        <p class="app-kind">Action game for Android</p>
+                        <p class="app-line">Steer a storm cloud with one thumb and chain lightning through swarms of invaders. Quick four-minute runs, bosses with weak spots, and no purchases or energy timers.</p>
+                        <p class="app-links"><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.stormcloud&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
                            target="_blank" rel="noopener noreferrer" data-cta="app-stormcloud"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            View on Google Play
-                        </a>
-                        <a href="storm-cloud/press/" data-cta="app-storm-cloud-press"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            Press kit
-                        </a>
+                           class="link-accent">View on Google Play</a><a href="storm-cloud/press/" data-cta="app-storm-cloud-press" class="link-accent">Press kit</a></p>
                     </div>
-                </article>
-
-                <article class="surface-card flex flex-col p-8">
-                    <div class="flex items-center gap-4 mb-4">
-                        <img src="tilt-push/press/icon-128.png" alt="" width="48" height="48" loading="lazy" class="w-12 h-12 shrink-0 rounded-xl">
-                        <div>
-                            <h3 class="font-display text-xl font-bold text-ink">Tilt Push</h3>
-                            <p class="text-sm text-muted mt-1">Puzzle game for Android</p>
-                        </div>
-                    </div>
-                    <p class="text-muted mb-6 flex-1">Push a box one square and the whole floor tips a quarter turn. A calm puzzle with 80 levels, a new daily level, and no timer or lives.</p>
-                    <div class="flex flex-wrap gap-x-6 gap-y-2">
-                        <a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.tiltpush&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
+                </li>
+                <li class="app">
+                    <img src="tilt-push/press/icon-128.png" alt="" width="56" height="56" loading="lazy" class="app-icon">
+                    <div class="app-body">
+                        <h3 class="app-name">Tilt Push</h3>
+                        <p class="app-kind">Puzzle game for Android</p>
+                        <p class="app-line">Push a box one square and the whole floor tips a quarter turn. A calm puzzle with 80 levels, a new daily level, and no timer or lives.</p>
+                        <p class="app-links"><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.tiltpush&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddirect%26utm_campaign%3Dhomepage"
                            target="_blank" rel="noopener noreferrer" data-cta="app-tiltpush"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            View on Google Play
-                        </a>
-                        <a href="tilt-push/press/" data-cta="app-tilt-push-press"
-                           class="link-accent font-semibold inline-flex items-center gap-2">
-                            Press kit
-                        </a>
+                           class="link-accent">View on Google Play</a><a href="tilt-push/press/" data-cta="app-tilt-push-press" class="link-accent">Press kit</a></p>
                     </div>
-                </article>
+                </li>
+                </ul>
             </div>
         </section>
 
-        <section id="contact" class="text-center mb-24 scroll-mt-24">
-            <h2 class="section-title">Contact</h2>
-            <p class="section-lead mb-8">Ready for the next step? Message us: most conversations start on WhatsApp.</p>
+        <section id="faq" class="block scroll-mt-24">
+            <div class="wrap faq">
+                <div class="faq-head">
+                    <h2 class="sec-title">FAQ</h2>
+                    <p class="sec-lead">Straight answers before you message us.</p>
+                </div>
+                <dl class="faq-list">
+                    <div><dt>How much does it cost?</dt><dd>Packages are scoped to your goals. We share clear pricing after the free discovery chat. No surprise invoices.</dd></div>
+                    <div><dt>Are sessions online?</dt><dd>Yes. Coaching and mocks run online. Session length depends on the package we agree together.</dd></div>
+                    <div><dt>Which languages do you support?</dt><dd>English and Tamil.</dd></div>
+                    <div><dt>Do I have to continue after the discovery chat?</dt><dd>No. The discovery chat is free and obligation-free. We only continue if it is a clear fit for both sides.</dd></div>
+                    <div><dt>How do I get started?</dt><dd>Message us on WhatsApp with a short note about where you are and what you want next. We will take it from there.</dd></div>
+                </dl>
+            </div>
+        </section>
 
-            <div class="max-w-xl mx-auto border border-line bg-surface rounded-xl p-8">
-                <p class="text-sm text-muted mb-5">Fastest way to reach us</p>
-                <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27d%20like%20to%20know%20more%20about%20your%20career%20coaching%20services."
-                   target="_blank" rel="noopener noreferrer" data-cta="whatsapp-contact"
-                   aria-label="Chat on WhatsApp with Sanoj Technologies"
-                   class="btn-accent">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
-                    Chat on WhatsApp
-                </a>
-
-                <div class="mt-8 pt-8 border-t border-line flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-10">
-                    <a href="tel:+919840916039" data-cta="phone" aria-label="+91-9840916039, call Sanoj Technologies"
-                       class="link-accent text-lg font-medium">
-                        +91-9840916039
+        <section id="contact" class="band band-close scroll-mt-24">
+            <div class="wrap close">
+                <div class="close-head">
+                    <h2 class="sec-title">Contact</h2>
+                    <p class="sec-lead">Ready for the next step? Message us: most conversations start on WhatsApp.</p>
+                </div>
+                <div class="close-body">
+                    <p class="close-label">Fastest way to reach us</p>
+                    <a href="https://wa.me/919840916039?text=Hi%20Sanoj%20Technologies%2C%20I%27d%20like%20to%20know%20more%20about%20your%20career%20coaching%20services."
+                       target="_blank" rel="noopener noreferrer" data-cta="whatsapp-contact"
+                       aria-label="Chat on WhatsApp with Sanoj Technologies"
+                       class="btn-accent">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+                        Chat on WhatsApp
                     </a>
-                    <a href="mailto:contact@sanojtechnologies.com" data-cta="email" aria-label="contact@sanojtechnologies.com, email Sanoj Technologies"
-                       class="link-accent text-lg font-medium">
-                        contact@sanojtechnologies.com
-                    </a>
+                    <p class="close-lines">
+                        <a href="tel:+919840916039" data-cta="phone" aria-label="+91-9840916039, call Sanoj Technologies"
+                           class="link-accent">+91-9840916039</a>
+                        <a href="mailto:contact@sanojtechnologies.com" data-cta="email" aria-label="contact@sanojtechnologies.com, email Sanoj Technologies"
+                           class="link-accent">contact@sanojtechnologies.com</a>
+                    </p>
                 </div>
             </div>
         </section>
 
-        </div>
     </main>
 
-    <footer class="border-t border-line bg-mist text-muted mt-8">
-        <div class="container mx-auto px-6 pt-8 pb-28 md:pb-8 text-center space-y-2">
-            <p>&copy; <span id="year">2026</span> Sanoj Technologies. All Rights Reserved.</p>
-            <p class="text-sm">Teaching &amp; Writing at <a href="https://learnwithmanoj.com/" target="_blank" rel="noopener noreferrer" data-cta="learnwithmanoj" class="link-accent underline">LearnwithManoj</a></p>
-            <p class="text-sm flex justify-center gap-6"><a href="press/" class="link-accent">Press kits</a><a href="privacy.html" class="link-accent">Privacy Policy</a></p>
+    <footer class="colophon">
+        <div class="wrap colophon-inner">
+            <p class="colophon-name">&copy; <span id="year">2026</span> Sanoj Technologies. All Rights Reserved.</p>
+            <p>Teaching &amp; Writing at <a href="https://learnwithmanoj.com/" target="_blank" rel="noopener noreferrer" data-cta="learnwithmanoj" class="link-accent underline">LearnwithManoj</a></p>
+            <p class="colophon-links"><a href="press/" class="link-accent">Press kits</a><a href="privacy.html" class="link-accent">Privacy Policy</a></p>
         </div>
     </footer>
 
