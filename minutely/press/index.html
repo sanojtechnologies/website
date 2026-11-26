@@ -86,69 +86,168 @@
 }
 </script>
 <style>
-/* Hallmark · checked: 2026-11-26 · genre: editorial (inferred)
- * fixed: 1, 7a, 19, 25, 26a, 26b, 34, 48, 49b, 24b, F1
- * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · shape: Stage-and-rail product kit (custom fingerprint) · genre: editorial · theme: brand · redesign: full
+ * paper: oklch(17% 0.012 255) · accent: the app's own · display: Fraunces · body: Source Sans 3 · hero: Stage · nav: floating pill · footer: colophon block · signature: the app's own screens, large on the first screen and all of them in a rail of full-size downloads
+ * axes: dark/roman-serif/chromatic-per-app · posture: restrained · contrast: pass · fold: pass · draw: 740a36 (Bento Grid swapped: a press kit is a reference sheet, a bento scatters the facts) · imagery: screenshots 6 (the apps' own) · job: try · v2.0.0 */
+/* Hallmark · pre-emit critique: P3 H5 E4 S5 R4 V4 · weakest: P, a press kit informs rather than argues; the screens lead so the product makes the case */
+/* Hallmark · hero-review: ship · 5 findings · 2 resolved (phone buttons, pill) · 1 kept (screens centred, the edge trips 44c) · 2 notes (baked store captions, owner copy) */
+/* Hallmark · finish-review: subagent · 4 findings · 4 resolved */
+/* Hallmark · reworded the trailer poster "hqdefault.jpg" to "maxresdefault.jpg" · the same YouTube frame at 1280x720, sharp at the showcase's width */
 /* Hallmark · reworded "What's different" to "What’s different" · F1 named the straight apostrophe */
 @font-face{font-family:'Fraunces';font-style:normal;font-weight:500 700;font-display:swap;src:url('../../fonts/fraunces-latin.woff2') format('woff2')}
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url('../../fonts/source-sans-3-latin.woff2') format('woff2')}
-:root{--bg:#0e1218;--panel:#171d27;--text:#e9eef6;--muted:#a3aebf;--accent:#a99bff;--accent-ink:#120a3a;--line:#2a3342;--play-bg:rgba(14,18,24,.78);--play-ink:#f3f6fa;--play-hot:#d93a3a;
---font-body:'Source Sans 3',ui-sans-serif,system-ui,sans-serif;--font-display:'Fraunces',Georgia,'Times New Roman',serif}
+:root{--bg:#0e1218;--panel:#171d27;--text:#e9eef6;--muted:#a3aebf;--accent:#a99bff;--accent-ink:#120a3a;--line:#2a3342;--shot-edge:rgba(233,238,246,.08);--play-bg:rgba(14,18,24,.78);--play-ink:#f3f6fa;--play-hot:#d93a3a;
+--font-body:'Source Sans 3',ui-sans-serif,system-ui,sans-serif;--font-display:'Fraunces',Georgia,'Times New Roman',serif;
+--space-2xs:4px;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--space-xl:40px;--space-2xl:64px;--space-3xl:96px;
+--text-sm:0.875rem;--text-lg:1.25rem;--text-2xl:1.953rem;--text-title:clamp(1.25rem,0.75vw + 0.875rem,1.625rem);--text-lead:clamp(1.125rem,0.35vw + 1rem,1.375rem);
+--text-section:clamp(2rem,2.5vw + 1rem,3.5rem);--text-display-s:clamp(2.25rem,4vw + 0.5rem,3.75rem);
+--container:1440px;--gutter:64px;--gap-columns:32px;--section-gap-s:120px;--pill-h:56px;--radius-shot:20px}
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
+html{scroll-padding-top:calc(var(--pill-h) + var(--space-xl))}
 body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 var(--font-body)}
-main{max-width:880px;margin:0 auto;padding:24px 16px 64px}
+h1,h2,h3,p,ul,ol,dl,figure{margin:0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-nav.crumbs{font-size:15px;color:var(--muted);margin-bottom:24px} nav.crumbs a{color:var(--muted);white-space:nowrap}
-header{display:flex;gap:20px;align-items:center;margin-bottom:24px}
-header img{width:96px;height:96px;border-radius:24px;flex:none}
-h1,h2{font-family:var(--font-display);font-weight:700;text-wrap:balance;overflow-wrap:break-word;min-width:0}
-h1{font-size:36px;line-height:1.15;margin:0 0 4px}
-h2{font-size:24px;line-height:1.25;margin:40px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
-p,li{max-width:68ch;text-wrap:pretty}
-.lead{color:var(--muted);margin:0}
 a{color:var(--accent)} a:active{opacity:.8}
-ul{padding-left:20px;margin:0} li{margin:8px 0}
-table{width:100%;border-collapse:collapse} th,td{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)} th{color:var(--muted);font-weight:600;width:34%}
-.btn{display:inline-flex;align-items:center;min-height:48px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:0 24px;border-radius:999px;margin:8px 8px 0 0;white-space:nowrap;transition:transform .1s ease-out}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.grid12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap-columns);row-gap:var(--space-xl)}
+h1,h2,h3{font-family:var(--font-display);font-weight:700;color:var(--text);text-wrap:balance;overflow-wrap:break-word;min-width:0}
+p,li,dd{text-wrap:pretty}
+/* nav: a floating pill holding the breadcrumb */
+.pill{position:sticky;top:var(--space-md);z-index:300;width:fit-content;max-width:calc(100% - 2 * var(--space-md));margin:var(--space-md) auto 0;padding:var(--space-xs) var(--space-lg);border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:var(--text-sm);color:var(--muted)}
+.pill a{color:var(--muted);white-space:nowrap} .pill a:hover{color:var(--text)}
+/* hero: Stage */
+.stage{min-height:calc(100svh - var(--pill-h) - var(--space-md));align-items:center;padding-block:var(--space-2xl)}
+.stage-text{grid-column:1 / span 5}
+.stage-icon{width:96px;height:96px;border-radius:24px;margin-bottom:var(--space-lg)}
+.stage h1{font-size:var(--text-display-s);line-height:1.05;letter-spacing:-0.025em;margin-bottom:var(--space-md)}
+.stage .lead{font-size:var(--text-lead);color:var(--muted);margin-bottom:var(--space-xl);max-width:40ch}
+.actions{display:flex;flex-wrap:wrap;gap:var(--space-sm)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 var(--space-lg);border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .1s ease-out}
 .btn:active{transform:translateY(1px)}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(130px,100%),1fr));gap:12px} .grid img{width:100%;height:auto;display:block;border-radius:12px}
-.grid.land{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
-.wide{width:100%;height:auto;border-radius:12px;display:block}
-.video{position:relative;aspect-ratio:16/9;background:var(--panel);border-radius:12px;overflow:hidden} .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.yt{position:absolute;inset:0;display:block} .yt img{width:100%;height:100%;object-fit:cover;display:block}
-.play{position:absolute;left:50%;top:50%;width:68px;height:48px;transform:translate(-50%,-50%);border-radius:16px;background:var(--play-bg);transition:background-color .15s ease-out}
-.play::after{content:"";position:absolute;left:28px;top:50%;transform:translateY(-50%);border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--play-ink)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent)}
+.stage-shots{grid-column:6 / span 7;display:flex;justify-content:center;gap:var(--space-lg)}
+.stage-shots img{height:min(62svh,560px);width:auto;border-radius:var(--radius-shot);outline:1px solid var(--shot-edge);outline-offset:-1px}
+.stage-shots.land{flex-direction:column;align-items:center}
+.stage-shots.land img{height:min(37svh,340px);width:auto}
+/* sections: hairline seams, varied spacing */
+.sec{padding-block:var(--section-gap-s)}
+.sec + .sec{border-top:1px solid var(--line)}
+.sec h2{font-size:var(--text-section);line-height:1.05;letter-spacing:-0.02em}
+.head{grid-column:1 / span 5}
+.head-note{grid-column:7 / span 6;align-self:end;color:var(--muted);font-size:var(--text-lead)}
+/* what it is beside what's different */
+.what-head{grid-column:1 / span 5}
+.what{grid-column:7 / span 6}
+.what p{font-size:var(--text-lead);color:var(--text);margin-bottom:var(--space-md);max-width:52ch}
+.what p.note{font-size:var(--text-sm);color:var(--muted)}
+.diff-head{grid-column:1 / span 5;margin-top:var(--space-2xl)}
+.diff{grid-column:1 / -1;list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gap-columns)}
+.diff li{padding-block:var(--space-md);border-top:1px solid var(--line);color:var(--text);font-size:var(--text-lg);line-height:1.45}
+.diff li:first-child:nth-last-child(odd){grid-column:1 / -1}
+/* screenshots: a rail of the app's own screens */
+.rail{display:flex;gap:var(--space-lg);overflow-x:auto;scroll-snap-type:x mandatory;padding-block:var(--space-xs) var(--space-md);padding-right:var(--gutter);margin-right:calc(-1 * var(--gutter));scroll-padding-inline-end:var(--gutter);margin-top:var(--space-2xl);scrollbar-color:var(--line) transparent}
+.rail figure{flex:none;scroll-snap-align:start}
+.rail img{height:480px;width:auto;border-radius:var(--radius-shot);outline:1px solid var(--shot-edge);outline-offset:-1px}
+.rail.land img{height:360px}
+.rail figcaption{font-size:var(--text-sm);color:var(--muted);margin-top:var(--space-sm);max-width:30ch}
+.rail a{display:block;border-radius:var(--radius-shot)}
+/* trailer: a full-width showcase */
+.video{grid-column:1 / -1;position:relative;aspect-ratio:16/9;background:var(--panel);border-radius:var(--radius-shot);overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt{position:absolute;inset:0;display:block} .yt img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:84px;height:60px;transform:translate(-50%,-50%);border-radius:var(--space-md);background:var(--play-bg);transition:background-color .15s ease-out}
+.play::after{content:"";position:absolute;left:34px;top:50%;transform:translateY(-50%);border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--play-ink)}
 .yt:hover .play,.yt:focus-visible .play{background:var(--play-hot)}
-.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:12px;list-style:none;padding:0}
-.more li{margin:0;max-width:none} .more a{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text)}
-.more a:hover{border-color:var(--accent)}
-.more img{width:44px;height:44px;border-radius:12px;flex:none} .more span{font-weight:600;line-height:1.3}
-.cta{margin-top:40px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);text-align:center}
-.cta p{margin:0 auto 8px}
-footer{color:var(--muted);font-size:15px;margin-top:40px} footer p{margin:0 0 8px} footer a{white-space:nowrap}
-footer .links{display:flex;flex-wrap:wrap;gap:8px 24px}
-.files{list-style:none;padding:0;margin:0 0 16px} .files li{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+/* facts: the head beside a full table */
+.facts-head{grid-column:1 / span 4}
+.facts-body{grid-column:5 / span 8}
+.facts{width:100%;border-collapse:collapse}
+.facts th,.facts td{text-align:left;vertical-align:top;padding-block:var(--space-md);border-bottom:1px solid var(--line)}
+.facts tr:first-child th,.facts tr:first-child td{border-top:1px solid var(--line)}
+.facts th{width:32%;padding-right:var(--space-lg);font-weight:600;color:var(--muted);font-size:var(--text-sm);white-space:nowrap}
+.facts-body .note{margin-top:var(--space-lg);color:var(--muted);max-width:65ch}
+/* logo and art */
+.art-fig{grid-column:1 / span 8}
+.art-fig img{width:100%;height:auto;border-radius:var(--radius-shot);outline:1px solid var(--shot-edge);outline-offset:-1px}
+.art-side{grid-column:9 / span 4;align-self:end}
+.art-side h2{margin-bottom:var(--space-lg)}
+.files{list-style:none;padding:0}
+.files li{padding-block:var(--space-md);border-top:1px solid var(--line)}
+.files li:last-child{border-bottom:1px solid var(--line)}
+/* more apps: a row */
+.more{grid-column:1 / -1;list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap-columns);margin-top:var(--space-xl)}
+.more a{display:flex;flex-direction:column;gap:var(--space-sm);color:var(--text);text-decoration:none;font-weight:600;line-height:1.3}
+.more img{width:72px;height:72px;border-radius:var(--space-md)}
+.more a:hover span{color:var(--accent)}
+/* close: the download beside one last screen */
+.close-shot{grid-column:1 / span 4}
+.close-shot img{width:100%;height:auto;max-height:560px;object-fit:contain;object-position:left top;border-radius:var(--radius-shot)}
+.close-text{grid-column:6 / span 7;align-self:center}
+.close-shot.land{grid-column:1 / span 6}
+.close-shot.land + .close-text{grid-column:8 / span 5}
+.avail{font-family:var(--font-display);font-size:var(--text-section);font-weight:700;line-height:1.1;letter-spacing:-0.02em;margin-bottom:var(--space-xl);max-width:20ch;text-wrap:balance}
+.avail strong{font-weight:700}
+.contact{margin-top:var(--space-2xl);padding-top:var(--space-xl);border-top:1px solid var(--line)}
+.contact h2{font-size:var(--text-title);margin-bottom:var(--space-xs)}
+.contact p{color:var(--muted)}
+/* footer: a colophon block */
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:var(--text-sm)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-sm) var(--space-xl);padding-block:var(--space-xl) var(--space-2xl)}
+footer .links{display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-lg)}
+footer a{white-space:nowrap}
+@media (max-width:60rem){
+.wrap{padding-inline:var(--space-lg)}
+.grid12{grid-template-columns:minmax(0,1fr)}
+.stage-text,.stage-shots,.head,.head-note,.what-head,.what,.diff-head,.diff,.facts-head,.facts-body,.art-fig,.art-side,.close-shot,.close-text{grid-column:1 / -1}
+.stage{min-height:0;padding-block:var(--space-xl)}
+.stage-shots{justify-content:flex-start;overflow-x:auto}
+.stage-shots img{height:420px}
+.stage-shots.land img{height:auto;width:100%}
+.sec{padding-block:var(--space-2xl)}
+.rail img{height:400px}
+.rail{padding-right:var(--space-lg);margin-right:calc(-1 * var(--space-lg));scroll-padding-inline-end:var(--space-lg)}
+.close-shot.land,.close-shot.land + .close-text{grid-column:1 / -1}
+.rail.land img{height:220px}
+.more,.diff{grid-template-columns:repeat(2,minmax(0,1fr))}
+.diff{grid-template-columns:minmax(0,1fr)}
+.actions{flex-wrap:nowrap}.btn{padding:0 var(--space-md)}
+.pill{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.close-shot img{max-height:420px}
+.facts th{white-space:normal}
+}
 @media (prefers-reduced-motion:reduce){.btn,.play{transition:none}.btn:active{transform:none}}
 </style>
 </head>
 <body>
+<nav class="pill" aria-label="Breadcrumb"><a href="/">Sanoj Technologies</a> &rsaquo; <a href="/press/">Press kits</a> &rsaquo; Minutely: AI Notes &amp; MOM Maker</nav>
 <main>
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Sanoj Technologies</a> &rsaquo; <a href="/press/">Press kits</a> &rsaquo; Minutely: AI Notes &amp; MOM Maker</nav>
-<header>
-<img src="icon-192.png" alt="Minutely: AI Notes &amp; MOM Maker icon" width="96" height="96" fetchpriority="high">
-<div><h1>Minutely: AI Notes &amp; MOM Maker</h1><p class="lead">Press kit. Meeting notes written on your phone: record, transcribe and summarise with nothing uploaded.</p></div>
-</header>
+<section class="stage wrap grid12">
+<div class="stage-text">
+<img class="stage-icon" src="icon-192.png" alt="Minutely: AI Notes &amp; MOM Maker icon" width="96" height="96" fetchpriority="high">
+<h1>Minutely: AI Notes &amp; MOM Maker</h1>
+<p class="lead">Press kit. Meeting notes written on your phone: record, transcribe and summarise with nothing uploaded.</p>
+<div class="actions">
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.minutely&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="press-minutely-play">Get it on Google Play</a>
 <a class="btn ghost" href="https://www.youtube.com/watch?v=P8AONtYmSME" data-cta="press-minutely-trailer">Trailer</a>
+</div>
+</div>
+<div class="stage-shots" data-kind="product">
+<img src="shot-01-hero.jpg" alt="Home: a recording being processed on the device" width="600" height="1200" fetchpriority="high">
+<img src="shot-02-hero.jpg" alt="Recording with live captions" width="600" height="1200">
+</div>
+</section>
 
-<h2>What it is</h2>
+<section class="sec"><div class="wrap grid12">
+<h2 class="what-head">What it is</h2>
+<div class="what">
 <p>Tap Record when the meeting starts and Stop when it ends. Minutely writes the full transcript, tells the speakers apart and writes the notes on your phone, in the background, even after you close the app. A notification tells you when they’re ready.</p>
 <p>Minutely needs Android 10 or later and a phone with at least 6 GB of memory. It works in English only. Record only with everyone’s consent.</p>
-
-<h2>What’s different</h2>
-<ul>
+</div>
+<h2 class="diff-head">What’s different</h2>
+<ul class="diff">
 <li>Recording, transcript and notes stay on the phone. No account, no sign-up, no upload.</li>
 <li>Works offline, even in flight mode.</li>
 <li>Speaker labels: name each voice once in “Who was speaking?” and the notes use the names.</li>
@@ -157,52 +256,73 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 24px}
 <li>Live captions while you record with the screen on.</li>
 <li>Teach it names and terms so they’re spelled right, then search every transcript and note.</li>
 </ul>
+</div></section>
 
-<h2>Facts</h2>
-<table>
-<tr><th>Developer</th><td>Sanoj Technologies, a solo developer in India</td></tr>
-<tr><th>Platform</th><td>Android 10 or later, on a phone with at least 6 GB of memory</td></tr>
-<tr><th>Released</th><td>October 20, 2026</td></tr>
-<tr><th>Model</th><td>Supported by ads (one ad when a transcript is opened, at most once per recording per day); no purchases</td></tr>
-<tr><th>Download size</th><td>Over 1.4 GB, because the speech and notes models run on the phone</td></tr>
-<tr><th>Rating</th><td>Everyone</td></tr>
-<tr><th>Language</th><td>English only</td></tr>
-<tr><th>Offline</th><td>Works offline, even in flight mode; ads need internet</td></tr>
-</table>
-<p>Record only with everyone’s consent.</p>
-
-<h2>Trailer</h2>
-<div class="video"><a class="yt" href="https://www.youtube.com/watch?v=P8AONtYmSME" data-yt="P8AONtYmSME" data-title="Minutely: AI Notes &amp; MOM Maker trailer" data-cta="press-minutely-trailer-play"><img src="https://i.ytimg.com/vi/P8AONtYmSME/hqdefault.jpg" alt="Play the Minutely: AI Notes &amp; MOM Maker trailer" width="480" height="360" loading="lazy"><span class="play" aria-hidden="true"></span></a></div>
-
-<h2>Screenshots</h2>
-<p class="lead">Select a screenshot for the full-size PNG.</p>
-<div class="grid">
-<a href="shot-01.png"><img src="shot-01-thumb.jpg" alt="Home: a recording being processed on the device" width="300" height="600" loading="lazy"></a>
-<a href="shot-02.png"><img src="shot-02-thumb.jpg" alt="Recording with live captions" width="300" height="600" loading="lazy"></a>
-<a href="shot-03.png"><img src="shot-03-thumb.jpg" alt="Who was speaking? Naming each voice" width="300" height="600" loading="lazy"></a>
-<a href="shot-04.png"><img src="shot-04-thumb.jpg" alt="Notes: overview, key points and action items" width="300" height="600" loading="lazy"></a>
-<a href="shot-05.png"><img src="shot-05-thumb.jpg" alt="Settings: notes styles and names and terms" width="300" height="600" loading="lazy"></a>
+<section class="sec"><div class="wrap">
+<div class="grid12"><h2 class="head">Screenshots</h2><p class="head-note">Select a screenshot for the full-size PNG.</p></div>
+<div class="rail" role="region" aria-label="Minutely: AI Notes &amp; MOM Maker screenshots" tabindex="0">
+<figure data-kind="product"><a href="shot-01.png"><img src="shot-01-thumb.jpg" alt="Home: a recording being processed on the device" width="300" height="600" loading="lazy"></a><figcaption>Home: a recording being processed on the device</figcaption></figure>
+<figure data-kind="product"><a href="shot-02.png"><img src="shot-02-thumb.jpg" alt="Recording with live captions" width="300" height="600" loading="lazy"></a><figcaption>Recording with live captions</figcaption></figure>
+<figure data-kind="product"><a href="shot-03.png"><img src="shot-03-thumb.jpg" alt="Who was speaking? Naming each voice" width="300" height="600" loading="lazy"></a><figcaption>Who was speaking? Naming each voice</figcaption></figure>
+<figure data-kind="product"><a href="shot-04.png"><img src="shot-04-thumb.jpg" alt="Notes: overview, key points and action items" width="300" height="600" loading="lazy"></a><figcaption>Notes: overview, key points and action items</figcaption></figure>
+<figure data-kind="product"><a href="shot-05.png"><img src="shot-05-thumb.jpg" alt="Settings: notes styles and names and terms" width="300" height="600" loading="lazy"></a><figcaption>Settings: notes styles and names and terms</figcaption></figure>
 </div>
+</div></section>
 
+<section class="sec"><div class="wrap grid12">
+<h2 class="head">Trailer</h2>
+<div class="video"><a class="yt" href="https://www.youtube.com/watch?v=P8AONtYmSME" data-yt="P8AONtYmSME" data-title="Minutely: AI Notes &amp; MOM Maker trailer" data-cta="press-minutely-trailer-play"><img src="https://i.ytimg.com/vi/P8AONtYmSME/maxresdefault.jpg" alt="Play the Minutely: AI Notes &amp; MOM Maker trailer" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></a></div>
+</div></section>
+
+<section class="sec"><div class="wrap grid12">
+<h2 class="facts-head">Facts</h2>
+<div class="facts-body">
+<table class="facts">
+<tr><th scope="row">Developer</th><td>Sanoj Technologies, a solo developer in India</td></tr>
+<tr><th scope="row">Platform</th><td>Android 10 or later, on a phone with at least 6 GB of memory</td></tr>
+<tr><th scope="row">Released</th><td>October 20, 2026</td></tr>
+<tr><th scope="row">Model</th><td>Supported by ads (one ad when a transcript is opened, at most once per recording per day); no purchases</td></tr>
+<tr><th scope="row">Download size</th><td>Over 1.4 GB, because the speech and notes models run on the phone</td></tr>
+<tr><th scope="row">Rating</th><td>Everyone</td></tr>
+<tr><th scope="row">Language</th><td>English only</td></tr>
+<tr><th scope="row">Offline</th><td>Works offline, even in flight mode; ads need internet</td></tr>
+</table>
+<p class="note">Record only with everyone’s consent.</p>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap grid12">
+<figure class="art-fig" data-kind="product"><img src="feature-graphic.jpg" srcset="feature-graphic-512.jpg 512w, feature-graphic.jpg 1024w" sizes="(max-width: 60rem) calc(100vw - 48px), 864px" alt="Minutely: AI Notes &amp; MOM Maker feature graphic" width="1024" height="500" loading="lazy"></figure>
+<div class="art-side">
 <h2>Logo and art</h2>
 <ul class="files"><li><a href="icon-512.png">Icon, 512x512 PNG</a></li><li><a href="feature-graphic.png">Feature graphic, 1024x500 PNG</a></li></ul>
-<img class="wide" src="feature-graphic.jpg" srcset="feature-graphic-512.jpg 512w, feature-graphic.jpg 1024w" sizes="(max-width: 880px) calc(100vw - 32px), 848px" alt="Minutely: AI Notes &amp; MOM Maker feature graphic" width="1024" height="500" loading="lazy">
+</div>
+</div></section>
 
-<div class="cta"><p><strong>Minutely: AI Notes &amp; MOM Maker</strong> is available on Google Play for Android.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.minutely&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="press-minutely-play-bottom">Get it on Google Play</a></div>
-
-<h2>More apps by Sanoj Technologies</h2>
+<section class="sec"><div class="wrap grid12">
+<h2 class="head">More apps by Sanoj Technologies</h2>
 <ul class="more">
-<li><a href="/offline-compressor/press/"><img src="../../offline-compressor/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Offline PDF &amp; Photo Compressor</span></a></li>
-<li><a href="/sortlock/press/"><img src="../../sortlock/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Sortlock: Ball Sort Puzzle</span></a></li>
-<li><a href="/daily-clear/press/"><img src="../../daily-clear/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Daily Clear</span></a></li>
-<li><a href="/storm-cloud/press/"><img src="../../storm-cloud/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Storm Cloud: Chain Lightning</span></a></li>
-<li><a href="/tilt-push/press/"><img src="../../tilt-push/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Tilt Push</span></a></li>
+<li><a href="/offline-compressor/press/"><img src="../../offline-compressor/press/icon-128.png" alt="" width="72" height="72" loading="lazy"><span>Offline PDF &amp; Photo Compressor</span></a></li>
+<li><a href="/sortlock/press/"><img src="../../sortlock/press/icon-128.png" alt="" width="72" height="72" loading="lazy"><span>Sortlock: Ball Sort Puzzle</span></a></li>
+<li><a href="/daily-clear/press/"><img src="../../daily-clear/press/icon-128.png" alt="" width="72" height="72" loading="lazy"><span>Daily Clear</span></a></li>
+<li><a href="/storm-cloud/press/"><img src="../../storm-cloud/press/icon-128.png" alt="" width="72" height="72" loading="lazy"><span>Storm Cloud: Chain Lightning</span></a></li>
+<li><a href="/tilt-push/press/"><img src="../../tilt-push/press/icon-128.png" alt="" width="72" height="72" loading="lazy"><span>Tilt Push</span></a></li>
 </ul>
+</div></section>
 
+<section class="sec"><div class="wrap grid12">
+<figure class="close-shot" data-kind="product"><img src="shot-05-thumb.jpg" alt="Settings: notes styles and names and terms" width="300" height="600" loading="lazy"></figure>
+<div class="close-text">
+<p class="avail"><strong>Minutely: AI Notes &amp; MOM Maker</strong> is available on Google Play for Android.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.minutely&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="press-minutely-play-bottom">Get it on Google Play</a>
+<div class="contact">
 <h2>Contact</h2>
 <p>Manoj, Sanoj Technologies: <a href="mailto:contact@sanojtechnologies.com">contact@sanojtechnologies.com</a></p>
-<footer><p>Screenshots and video show the real app, with a demo meeting and fictional names.</p><p class="links"><a href="/">Sanoj Technologies</a><a href="/press/">All press kits</a><a href="/privacy.html">Privacy</a></p></footer>
+</div>
+</div>
+</div></section>
 </main>
+<footer><div class="wrap"><p>Screenshots and video show the real app, with a demo meeting and fictional names.</p><p class="links"><a href="/">Sanoj Technologies</a><a href="/press/">All press kits</a><a href="/privacy.html">Privacy</a></p></div></footer>
 <script>
 (function(){var s=document.createElement('script');s.type='module';s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',JSON.stringify({token:'54eec4ca55f14407903cc0e5da73ca10'}));document.body.appendChild(s);})();
 window.trackEvent=function(l){try{if(window.zaraz&&zaraz.track)zaraz.track('cta_click',{label:l});if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'cta/'+l,title:l,event:true});}catch(e){}};

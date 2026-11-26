@@ -66,14 +66,20 @@
         "thumb": "shot-01-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Photos into one PDF, pages in order"
+        "alt": "Photos into one PDF, pages in order",
+        "hero": "shot-01-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "shot-02.png",
         "thumb": "shot-02-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Home: compress photos or PDFs, offline"
+        "alt": "Home: compress photos or PDFs, offline",
+        "hero": "shot-02-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "shot-03.png",
@@ -177,14 +183,20 @@
         "thumb": "shot-01-thumb.jpg",
         "tw": 300,
         "th": 600,
-        "alt": "Home: a recording being processed on the device"
+        "alt": "Home: a recording being processed on the device",
+        "hero": "shot-01-hero.jpg",
+        "hw": 600,
+        "hh": 1200
       },
       {
         "file": "shot-02.png",
         "thumb": "shot-02-thumb.jpg",
         "tw": 300,
         "th": 600,
-        "alt": "Recording with live captions"
+        "alt": "Recording with live captions",
+        "hero": "shot-02-hero.jpg",
+        "hw": 600,
+        "hh": 1200
       },
       {
         "file": "shot-03.png",
@@ -286,14 +298,20 @@
         "thumb": "phone-01-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Sort colors, crack locks"
+        "alt": "Sort colors, crack locks",
+        "hero": "phone-01-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "phone-02.png",
         "thumb": "phone-02-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Dead-end notice"
+        "alt": "Dead-end notice",
+        "hero": "phone-02-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "phone-03.png",
@@ -396,14 +414,20 @@
         "thumb": "shot-01-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Placing a piece to fill a column"
+        "alt": "Placing a piece to fill a column",
+        "hero": "shot-01-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "shot-02.jpg",
         "thumb": "shot-02-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "The daily puzzle with all pieces on show"
+        "alt": "The daily puzzle with all pieces on show",
+        "hero": "shot-02-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "shot-03.jpg",
@@ -507,14 +531,20 @@
         "thumb": "shot-01-thumb.jpg",
         "tw": 720,
         "th": 405,
-        "alt": "The Sun boss, weak to lightning, takes triple damage"
+        "alt": "The Sun boss, weak to lightning, takes triple damage",
+        "hero": "shot-01-hero.jpg",
+        "hw": 1280,
+        "hh": 720
       },
       {
         "file": "shot-02.png",
         "thumb": "shot-02-thumb.jpg",
         "tw": 720,
         "th": 405,
-        "alt": "Lightning chains past the melting Iceberg"
+        "alt": "Lightning chains past the melting Iceberg",
+        "hero": "shot-02-hero.jpg",
+        "hw": 1280,
+        "hh": 720
       },
       {
         "file": "shot-03.png",
@@ -622,14 +652,20 @@
         "thumb": "shot-01-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Push a box and the whole floor tips"
+        "alt": "Push a box and the whole floor tips",
+        "hero": "shot-01-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "shot-02.png",
         "thumb": "shot-02-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "The top line shows which way boxes slide next"
+        "alt": "The top line shows which way boxes slide next",
+        "hero": "shot-02-hero.jpg",
+        "hw": 675,
+        "hh": 1200
       },
       {
         "file": "shot-03.png",
