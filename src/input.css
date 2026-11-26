@@ -1,5 +1,5 @@
-/* Hallmark · shape: Index-led hire page (custom fingerprint) · genre: editorial · theme: brand · redesign: polish (privacy, 404), full (/)
- * paper: oklch(17% 0.012 255) · accent: oklch(72% 0.08 150) · display: Fraunces · body: Source Sans 3 · hero: Index (/) · nav: edge-aligned, kept · footer: colophon · signature: the three packages are the hero, each one tap to its own pre-filled WhatsApp chat
+/* Hallmark · shape: Index-led hire page (custom fingerprint) · genre: editorial · theme: brand · redesign: full (/, privacy), polish (404)
+ * paper: oklch(17% 0.012 255) · accent: oklch(72% 0.08 150) · display: Fraunces · body: Source Sans 3 · hero: Index (/), Banner (/privacy.html), Ledge (/404.html) · privacy is a Long Document with an index rail, its words verbatim, being legal text · nav: edge-aligned, kept · footer: colophon · signature: the three packages are the hero, each one tap to its own pre-filled WhatsApp chat
  * axes: dark/roman-serif/chromatic-green · posture: restrained · contrast: pass · fold: pass · draw: 07c3f7 (Manifesto swapped: the copy makes no polemical claims) · imagery: app icons only · job: hire · v2.0.0 */
 /* Hallmark · pre-emit critique: P3 H5 E4 S4 R4 V4 · weakest: P, the copy is the owner's and states, it does not argue; the hero leads with the packages so the page argues by what it offers */
 /* Hallmark · reworded "1. Message on WhatsApp", "2. Short discovery chat", "3. Coaching sessions" back to the unnumbered heads · the numerals now come from the ordered list's counter */
@@ -7,6 +7,10 @@
 /* Hallmark · dropped headings "For individuals", "Results we aim for" and the five FAQ questions as h3 · the words stay, as the table's column heads and as <dt> terms in the FAQ's definition list */
 /* Hallmark · hero-review: fix · 5 findings · 3 resolved 1 partial 1 owner copy (the headline) */
 /* Hallmark · finish-review: subagent · 4 findings · 3 resolved · 1 dismissed (19, the owner's copyright line) */
+/* Hallmark · waive 78 · the privacy page's h2s are its ten policy headings, set inline in the reading column at 31px under the 84px title · a legal Long Document reads as one column, its heads part of the prose */
+/* Hallmark · waive 77 · the privacy body is a reading column of 68ch beside a sticky index of its ten sections · a privacy policy is read as running prose, never widened past its measure */
+/* Hallmark · dismissed 77 · the 404 page is one message and two ways out; a visitor who hit a broken link needs nothing more */
+/* Hallmark · privacy hero-review: fix · 5 findings · 4 resolved, 1 kept (the full index first on phones) · finish-review: fix · 3 findings · 3 resolved */
 /* Hallmark · answered F19 · Fraunces 700 for heads, Source Sans 400 and 600 for body and labels */
 /* Hallmark · dismissed 3 · the six images in Our apps are the apps' real store icons, not icons in tiles, and each sits beside its name and line */
 /* Hallmark · dismissed 19 · "All Rights Reserved" is the owner's copyright line, and a redesign does not reword legal text */
@@ -762,6 +766,170 @@
     .band,
     .block-tight {
       padding-block: var(--space-2xl);
+    }
+  }
+
+  /* ---------- Privacy (Hallmark redesign: full, Long Document with an index rail) ---------- */
+  .doc-banner {
+    min-height: calc(50svh - var(--nav-h));
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+  }
+  .doc-banner > .wrap {
+    width: 100%;
+  }
+  .doc-head {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gap-columns);
+    row-gap: var(--space-md);
+    align-items: end;
+    padding-block: var(--space-2xl);
+  }
+  .doc-head h1 {
+    grid-column: 1 / span 10;
+    font-family: var(--font-display);
+    font-size: var(--text-display);
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+  }
+  .doc-date {
+    grid-column: 1 / span 6;
+    font-size: var(--text-lead);
+    color: var(--muted);
+  }
+  .doc-body {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gap-columns);
+    padding-block: var(--space-2xl) var(--space-3xl);
+  }
+  .doc-index {
+    grid-column: 1 / span 4;
+    align-self: start;
+    position: sticky;
+    top: calc(var(--nav-h) + var(--space-lg));
+  }
+  .doc-index ol {
+    list-style: none;
+    counter-reset: doc;
+    border-top: 1px solid var(--line);
+  }
+  .doc-index li {
+    counter-increment: doc;
+    border-bottom: 1px solid var(--line);
+  }
+  .doc-index a {
+    display: flex;
+    gap: var(--space-sm);
+    padding-block: var(--space-xs);
+    color: var(--ink);
+    font-size: var(--text-md);
+    line-height: 1.35;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease-out;
+  }
+  .doc-index a::before {
+    content: counter(doc, decimal-leading-zero);
+    flex-shrink: 0;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .doc-index a:hover,
+  .doc-index a:active {
+    color: var(--accent-hover);
+  }
+  .doc-index a[aria-current="true"] {
+    box-shadow: inset 2px 0 0 var(--accent);
+    padding-left: var(--space-sm);
+  }
+  .doc-text {
+    grid-column: 6 / span 7;
+  }
+  .doc-sec {
+    max-width: 68ch;
+    font-size: 1.125rem;
+    scroll-margin-top: calc(var(--nav-h) + var(--space-md));
+    padding-bottom: var(--space-2xl);
+    color: var(--muted);
+    line-height: 1.7;
+  }
+  .doc-sec + .doc-sec {
+    padding-top: var(--space-xl);
+    border-top: 1px solid var(--line);
+  }
+  .doc-sec h2 {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: var(--space-md);
+  }
+  .doc-sec p + p,
+  .doc-sec p + ul,
+  .doc-sec ul + p {
+    margin-top: var(--space-sm);
+  }
+  .doc-sec ul {
+    list-style: disc;
+    padding-left: var(--space-lg);
+  }
+  .doc-sec li + li {
+    margin-top: var(--space-xs);
+  }
+  .doc-sec strong {
+    color: var(--ink);
+  }
+  .doc-sec a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .doc-close {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md) var(--space-xl);
+    max-width: calc(68ch * 1.125);
+    padding-top: var(--space-xl);
+    border-top: 1px solid var(--line);
+  }
+  .doc-close p {
+    font-family: var(--font-display);
+    font-size: var(--text-title);
+    font-weight: 700;
+    color: var(--ink);
+  }
+  @media (max-width: 60rem) {
+    .doc-head,
+    .doc-body {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .doc-head h1,
+    .doc-date,
+    .doc-index,
+    .doc-text {
+      grid-column: 1 / -1;
+    }
+    .doc-date {
+      justify-self: start;
+    }
+    .doc-head {
+      padding-block: var(--space-2xl) var(--space-xl);
+    }
+    .doc-banner {
+      min-height: 0;
+    }
+    .doc-index {
+      position: static;
+      margin-bottom: var(--space-xl);
+    }
+    .doc-sec h2 {
+      font-size: var(--text-xl);
     }
   }
 
