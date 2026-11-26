@@ -1,4 +1,13 @@
-/* Refined dark type system - Fraunces (display) + Source Sans 3 (body). */
+/* Hallmark · checked: 2026-11-26 · genre: editorial (inferred)
+ * floor: see the polish handoff · fixed: 26a, 34, 48, 49a, 63, 67, 54, 6a, 25, 29, 47c, 39b, 26b, F3
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · reworded "Message on WhatsApp", "Short discovery chat", "Coaching sessions" to "1. …", "2. …", "3. …" · 54 named the Step 1 to 3 ordinal labels above them */
+/* Hallmark · answered F19 · Fraunces 500 sets the hero subhead apart from the 700 name above it, Source Sans runs 400 and 600 */
+/* Hallmark · dismissed 19 · "All Rights Reserved" is the owner's copyright line, and a polish does not reword legal text */
+/* Hallmark · reworded 14 homepage lines from a spaced hyphen to a comma, colon or full stop, and set the section heads, nav and "Explore services" in sentence case · 19 named the stand-in dash */
+/* Hallmark · finish-review: subagent · 5 findings · 4 resolved · 1 printed as structural (8, 9, 59, 6b, 79: a layout pass, not a polish) */
+
+/* Refined dark type system: Fraunces (display) and Source Sans 3 (body). */
 
 @font-face {
   font-family: 'Fraunces';
@@ -47,6 +56,11 @@
   --accent-ink: #0e1218;
   --line: #2a3342;
   --edge: #1a2430;
+  --hero-top: #141a22;
+  --hero-foot: #0b0f14;
+  --focus: #97c9a8;
+  --font-body: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
 }
 
 @tailwind base;
@@ -54,14 +68,34 @@
 @tailwind utilities;
 
 @layer base {
+  html,
   body {
-    font-family: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-body);
     background-color: var(--bg);
     color: var(--ink);
   }
 
   h1, h2, h3, .font-display {
-    font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+    font-family: var(--font-display);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+    overflow-wrap: break-word;
+    min-width: 0;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
   }
 }
 
@@ -71,7 +105,9 @@
   }
 
   .btn-accent {
-    @apply inline-flex items-center justify-center gap-3 rounded-lg px-7 py-3.5 font-semibold transition-colors duration-200;
+    @apply inline-flex items-center justify-center gap-3 rounded-lg px-7 font-semibold whitespace-nowrap;
+    min-height: 48px;
+    transition: background-color 0.2s ease-out, transform 0.1s ease-out;
     background-color: var(--accent);
     color: var(--accent-ink);
   }
@@ -80,8 +116,15 @@
     background-color: var(--accent-hover);
   }
 
+  .btn-accent:active,
+  .btn-ghost:active {
+    transform: translateY(1px);
+  }
+
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg border px-7 py-3.5 font-semibold transition-colors duration-200;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border px-7 font-semibold whitespace-nowrap;
+    min-height: 48px;
+    transition: border-color 0.2s ease-out, color 0.2s ease-out, transform 0.1s ease-out;
     border-color: var(--line);
     color: var(--ink);
   }
@@ -94,6 +137,7 @@
   .surface-card {
     @apply rounded-xl border p-6 text-left;
     background-color: var(--surface);
+    color: var(--ink);
     border-color: var(--line);
   }
 
@@ -112,40 +156,15 @@
     transition: color 0.2s;
   }
 
-  .link-accent:hover {
+  .link-accent:hover,
+  .link-accent:active {
     color: var(--accent-hover);
   }
 
-  /* Full-bleed hero: deep charcoal wash + quiet geometric grid. No cyan glow. */
+  /* Full-bleed hero: a quiet tonal ramp in the page's own greys. */
   .hero-plane {
     position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    background:
-      linear-gradient(165deg, #141a22 0%, var(--bg) 48%, #0b0f14 100%);
-  }
-
-  .hero-plane::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background-image:
-      linear-gradient(to right, rgba(230, 233, 239, 0.04) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(230, 233, 239, 0.04) 1px, transparent 1px);
-    background-size: 48px 48px;
-    mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, #000 20%, transparent 75%);
-    animation: grid-drift 28s linear infinite;
-  }
-
-  .hero-plane::after {
-    content: '';
-    position: absolute;
-    inset: auto -15% -25% 35%;
-    z-index: -1;
-    height: 65%;
-    background: radial-gradient(ellipse at center, rgba(126, 184, 146, 0.09), transparent 68%);
-    pointer-events: none;
+    background: linear-gradient(165deg, var(--hero-top) 0%, var(--bg) 48%, var(--hero-foot) 100%);
   }
 
   .hero-rise {
@@ -172,18 +191,19 @@
   }
 }
 
-@keyframes grid-drift {
-  from { background-position: 0 0; }
-  to { background-position: 48px 24px; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  .hero-plane::before {
-    animation: none;
+  .btn-accent,
+  .btn-ghost {
+    transition: background-color 0.2s linear, border-color 0.2s linear, color 0.2s linear;
+  }
+
+  .btn-accent:active,
+  .btn-ghost:active {
+    transform: none;
   }
 
   .hero-rise,

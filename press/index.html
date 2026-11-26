@@ -70,36 +70,52 @@
 }
 </script>
 <style>
-:root{--bg:#0e1218;--panel:#171d27;--text:#e9eef6;--muted:#a3aebf;--accent:#7eb892;--accent-ink:#0e1218;--line:#2a3342}
+/* Hallmark · checked: 2026-11-26 · genre: editorial (inferred)
+ * fixed: 1, 7a, 19, 25, 26a, 26b, 34, 48, 49b, 24b, F1
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · reworded "What's different" to "What’s different" · F1 named the straight apostrophe */
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:500 700;font-display:swap;src:url('../fonts/fraunces-latin.woff2') format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url('../fonts/source-sans-3-latin.woff2') format('woff2')}
+:root{--bg:#0e1218;--panel:#171d27;--text:#e9eef6;--muted:#a3aebf;--accent:#7eb892;--accent-ink:#0e1218;--line:#2a3342;--play-bg:rgba(14,18,24,.78);--play-ink:#f3f6fa;--play-hot:#d93a3a;
+--font-body:'Source Sans 3',ui-sans-serif,system-ui,sans-serif;--font-display:'Fraunces',Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 var(--font-body)}
 main{max-width:880px;margin:0 auto;padding:24px 16px 64px}
-nav.crumbs{font-size:14px;color:var(--muted);margin-bottom:24px} nav.crumbs a{color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav.crumbs{font-size:15px;color:var(--muted);margin-bottom:24px} nav.crumbs a{color:var(--muted);white-space:nowrap}
 header{display:flex;gap:20px;align-items:center;margin-bottom:24px}
-header img{width:96px;height:96px;border-radius:22px;flex:none}
-h1{font-size:34px;line-height:1.15;margin:0 0 4px}
-h2{font-size:21px;margin:40px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+header img{width:96px;height:96px;border-radius:24px;flex:none}
+h1,h2{font-family:var(--font-display);font-weight:700;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+h1{font-size:36px;line-height:1.15;margin:0 0 4px}
+h2{font-size:24px;line-height:1.25;margin:40px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
+p,li{max-width:68ch;text-wrap:pretty}
 .lead{color:var(--muted);margin:0}
-a{color:var(--accent)}
-ul{padding-left:20px;margin:0} li{margin:6px 0}
+a{color:var(--accent)} a:active{opacity:.8}
+ul{padding-left:20px;margin:0} li{margin:8px 0}
 table{width:100%;border-collapse:collapse} th,td{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)} th{color:var(--muted);font-weight:600;width:34%}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;margin:6px 8px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:0 24px;border-radius:999px;margin:8px 8px 0 0;white-space:nowrap;transition:transform .1s ease-out}
+.btn:active{transform:translateY(1px)}
 .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px} .grid img{width:100%;height:auto;display:block;border-radius:10px}
-.grid.land{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(130px,100%),1fr));gap:12px} .grid img{width:100%;height:auto;display:block;border-radius:12px}
+.grid.land{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
 .wide{width:100%;height:auto;border-radius:12px;display:block}
 .video{position:relative;aspect-ratio:16/9;background:var(--panel);border-radius:12px;overflow:hidden} .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .yt{position:absolute;inset:0;display:block} .yt img{width:100%;height:100%;object-fit:cover;display:block}
-.play{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:14px;background:rgba(0,0,0,.72)}
-.play::after{content:"";position:absolute;left:28px;top:14px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}
-.yt:hover .play,.yt:focus-visible .play{background:#e00}
-.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;list-style:none;padding:0}
-.more li{margin:0} .more a{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text)}
-.more img{width:44px;height:44px;border-radius:10px;flex:none} .more span{font-weight:600;line-height:1.3}
-.cta{margin-top:40px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel);text-align:center}
-.cta p{margin:0 0 8px}
-footer{color:var(--muted);font-size:15px;margin-top:40px}
-.apps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}.apps li{margin:0;display:flex;gap:16px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.apps img{width:64px;height:64px;border-radius:14px;flex:none}.apps h2{margin:0;padding:0;border:0;font-size:19px}.apps p{margin:2px 0 6px;color:var(--muted)}.apps .links a{margin-right:16px;font-weight:600}
+.play{position:absolute;left:50%;top:50%;width:68px;height:48px;transform:translate(-50%,-50%);border-radius:16px;background:var(--play-bg);transition:background-color .15s ease-out}
+.play::after{content:"";position:absolute;left:28px;top:50%;transform:translateY(-50%);border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--play-ink)}
+.yt:hover .play,.yt:focus-visible .play{background:var(--play-hot)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:12px;list-style:none;padding:0}
+.more li{margin:0;max-width:none} .more a{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text)}
+.more a:hover{border-color:var(--accent)}
+.more img{width:44px;height:44px;border-radius:12px;flex:none} .more span{font-weight:600;line-height:1.3}
+.cta{margin-top:40px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);text-align:center}
+.cta p{margin:0 auto 8px}
+footer{color:var(--muted);font-size:15px;margin-top:40px} footer p{margin:0 0 8px} footer a{white-space:nowrap}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 24px}
+.files{list-style:none;padding:0;margin:0 0 16px} .files li{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){.btn,.play{transition:none}.btn:active{transform:none}}
+.apps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:16px}.apps li{margin:0;max-width:none;display:flex;gap:16px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.apps img{width:64px;height:64px;border-radius:16px;flex:none}.apps h2{margin:0;padding:0;border:0;font-size:20px}.apps p{margin:4px 0 8px;color:var(--muted)}.apps .links a{margin-right:16px;font-weight:600;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -108,17 +124,17 @@ footer{color:var(--muted);font-size:15px;margin-top:40px}
 <h1>Press kits</h1>
 <p class="lead">Android apps and games by Sanoj Technologies, a solo developer in India. Each kit has facts, screenshots, the icon and feature graphic, and the trailer where there is one.</p>
 <ul class="apps">
-<li><img src="/offline-compressor/press/icon-128.png" alt="Offline PDF &amp; Photo Compressor icon" width="64" height="64" loading="lazy"><div><h2>Offline PDF &amp; Photo Compressor</h2><p>Compress photos and PDFs to a size you choose, on the phone.</p><span class="links"><a href="/offline-compressor/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.pocket_compress&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-offline-compressor-play">Google Play</a></span></div></li>
-<li><img src="/minutely/press/icon-128.png" alt="Minutely: AI Notes &amp; MOM Maker icon" width="64" height="64" loading="lazy"><div><h2>Minutely: AI Notes &amp; MOM Maker</h2><p>Record a meeting and get the transcript and minutes, on the phone.</p><span class="links"><a href="/minutely/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.minutely&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-minutely-play">Google Play</a></span></div></li>
-<li><img src="/sortlock/press/icon-128.png" alt="Sortlock: Ball Sort Puzzle icon" width="64" height="64" loading="lazy"><div><h2>Sortlock: Ball Sort Puzzle</h2><p>A ball sort puzzle with color locks, order locks and a daily puzzle.</p><span class="links"><a href="/sortlock/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.sortlock&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-sortlock-play">Google Play</a></span></div></li>
-<li><img src="/daily-clear/press/icon-128.png" alt="Daily Clear icon" width="64" height="64" loading="lazy"><div><h2>Daily Clear</h2><p>One block puzzle a day, with every piece on show.</p><span class="links"><a href="/daily-clear/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.dailyclear&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-daily-clear-play">Google Play</a></span></div></li>
-<li><img src="/storm-cloud/press/icon-128.png" alt="Storm Cloud: Chain Lightning icon" width="64" height="64" loading="lazy"><div><h2>Storm Cloud: Chain Lightning</h2><p>Steer a storm cloud and chain lightning through swarms of invaders.</p><span class="links"><a href="/storm-cloud/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.stormcloud&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-storm-cloud-play">Google Play</a></span></div></li>
-<li><img src="/tilt-push/press/icon-128.png" alt="Tilt Push icon" width="64" height="64" loading="lazy"><div><h2>Tilt Push</h2><p>Push a box and the whole floor tips. 80 levels and a daily level.</p><span class="links"><a href="/tilt-push/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.tiltpush&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-tilt-push-play">Google Play</a></span></div></li>
+<li><img src="../offline-compressor/press/icon-128.png" alt="Offline PDF &amp; Photo Compressor icon" width="64" height="64"><div><h2>Offline PDF &amp; Photo Compressor</h2><p>Compress photos and PDFs to a size you choose, on the phone.</p><span class="links"><a href="/offline-compressor/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.pocket_compress&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-offline-compressor-play">Google Play</a></span></div></li>
+<li><img src="../minutely/press/icon-128.png" alt="Minutely: AI Notes &amp; MOM Maker icon" width="64" height="64"><div><h2>Minutely: AI Notes &amp; MOM Maker</h2><p>Record a meeting and get the transcript and minutes, on the phone.</p><span class="links"><a href="/minutely/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.minutely&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-minutely-play">Google Play</a></span></div></li>
+<li><img src="../sortlock/press/icon-128.png" alt="Sortlock: Ball Sort Puzzle icon" width="64" height="64"><div><h2>Sortlock: Ball Sort Puzzle</h2><p>A ball sort puzzle with color locks, order locks and a daily puzzle.</p><span class="links"><a href="/sortlock/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.sortlock&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-sortlock-play">Google Play</a></span></div></li>
+<li><img src="../daily-clear/press/icon-128.png" alt="Daily Clear icon" width="64" height="64"><div><h2>Daily Clear</h2><p>One block puzzle a day, with every piece on show.</p><span class="links"><a href="/daily-clear/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.dailyclear&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-daily-clear-play">Google Play</a></span></div></li>
+<li><img src="../storm-cloud/press/icon-128.png" alt="Storm Cloud: Chain Lightning icon" width="64" height="64"><div><h2>Storm Cloud: Chain Lightning</h2><p>Steer a storm cloud and chain lightning through swarms of invaders.</p><span class="links"><a href="/storm-cloud/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.stormcloud&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-storm-cloud-play">Google Play</a></span></div></li>
+<li><img src="../tilt-push/press/icon-128.png" alt="Tilt Push icon" width="64" height="64"><div><h2>Tilt Push</h2><p>Push a box and the whole floor tips. 80 levels and a daily level.</p><span class="links"><a href="/tilt-push/press/">Press kit</a><a href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.tiltpush&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="presshub-tilt-push-play">Google Play</a></span></div></li>
 </ul>
 
 <h2>Contact</h2>
 <p>Manoj, Sanoj Technologies: <a href="mailto:contact@sanojtechnologies.com">contact@sanojtechnologies.com</a></p>
-<footer><a href="/">Sanoj Technologies</a> &middot; <a href="/privacy.html">Privacy</a></footer>
+<footer><p class="links"><a href="/">Sanoj Technologies</a><a href="/privacy.html">Privacy</a></p></footer>
 </main>
 <script>
 (function(){var s=document.createElement('script');s.type='module';s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',JSON.stringify({token:'54eec4ca55f14407903cc0e5da73ca10'}));document.body.appendChild(s);})();

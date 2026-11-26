@@ -1,6 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ['./index.html', './privacy.html', './404.html'],
+  // Use ringColor.DEFAULT (the site's focus token) as is, instead of a blue fallback.
+  future: { respectDefaultRingColorOpacity: true },
   theme: {
     extend: {
       colors: {
@@ -16,10 +18,15 @@ module.exports = {
         mist: 'var(--bg-mist)',
         edge: 'var(--edge)',
         studio: 'var(--bg)',
+        gray: { 400: 'var(--muted)' },
       },
+      // Point Tailwind's defaults (preflight borders, placeholders, rings) at the site's own tokens.
+      borderColor: { DEFAULT: 'var(--line)' },
+      ringColor: { DEFAULT: 'var(--focus)' },
+      ringOffsetColor: { DEFAULT: 'var(--bg)' },
       fontFamily: {
-        display: ['Fraunces', 'Georgia', 'Times New Roman', 'serif'],
-        sans: ['"Source Sans 3"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)'],
+        sans: ['var(--font-body)'],
       },
     },
   },

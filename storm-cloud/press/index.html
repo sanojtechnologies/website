@@ -91,35 +91,51 @@
 }
 </script>
 <style>
-:root{--bg:#0e1218;--panel:#171d27;--text:#e9eef6;--muted:#a3aebf;--accent:#7cc8ff;--accent-ink:#04182b;--line:#2a3342}
+/* Hallmark · checked: 2026-11-26 · genre: editorial (inferred)
+ * fixed: 1, 7a, 19, 25, 26a, 26b, 34, 48, 49b, 24b, F1
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · reworded "What's different" to "What’s different" · F1 named the straight apostrophe */
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:500 700;font-display:swap;src:url('../../fonts/fraunces-latin.woff2') format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url('../../fonts/source-sans-3-latin.woff2') format('woff2')}
+:root{--bg:#0e1218;--panel:#171d27;--text:#e9eef6;--muted:#a3aebf;--accent:#7cc8ff;--accent-ink:#04182b;--line:#2a3342;--play-bg:rgba(14,18,24,.78);--play-ink:#f3f6fa;--play-hot:#d93a3a;
+--font-body:'Source Sans 3',ui-sans-serif,system-ui,sans-serif;--font-display:'Fraunces',Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 var(--font-body)}
 main{max-width:880px;margin:0 auto;padding:24px 16px 64px}
-nav.crumbs{font-size:14px;color:var(--muted);margin-bottom:24px} nav.crumbs a{color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav.crumbs{font-size:15px;color:var(--muted);margin-bottom:24px} nav.crumbs a{color:var(--muted);white-space:nowrap}
 header{display:flex;gap:20px;align-items:center;margin-bottom:24px}
-header img{width:96px;height:96px;border-radius:22px;flex:none}
-h1{font-size:34px;line-height:1.15;margin:0 0 4px}
-h2{font-size:21px;margin:40px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+header img{width:96px;height:96px;border-radius:24px;flex:none}
+h1,h2{font-family:var(--font-display);font-weight:700;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+h1{font-size:36px;line-height:1.15;margin:0 0 4px}
+h2{font-size:24px;line-height:1.25;margin:40px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
+p,li{max-width:68ch;text-wrap:pretty}
 .lead{color:var(--muted);margin:0}
-a{color:var(--accent)}
-ul{padding-left:20px;margin:0} li{margin:6px 0}
+a{color:var(--accent)} a:active{opacity:.8}
+ul{padding-left:20px;margin:0} li{margin:8px 0}
 table{width:100%;border-collapse:collapse} th,td{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)} th{color:var(--muted);font-weight:600;width:34%}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;margin:6px 8px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:0 24px;border-radius:999px;margin:8px 8px 0 0;white-space:nowrap;transition:transform .1s ease-out}
+.btn:active{transform:translateY(1px)}
 .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px} .grid img{width:100%;height:auto;display:block;border-radius:10px}
-.grid.land{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(130px,100%),1fr));gap:12px} .grid img{width:100%;height:auto;display:block;border-radius:12px}
+.grid.land{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
 .wide{width:100%;height:auto;border-radius:12px;display:block}
 .video{position:relative;aspect-ratio:16/9;background:var(--panel);border-radius:12px;overflow:hidden} .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .yt{position:absolute;inset:0;display:block} .yt img{width:100%;height:100%;object-fit:cover;display:block}
-.play{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:14px;background:rgba(0,0,0,.72)}
-.play::after{content:"";position:absolute;left:28px;top:14px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}
-.yt:hover .play,.yt:focus-visible .play{background:#e00}
-.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;list-style:none;padding:0}
-.more li{margin:0} .more a{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text)}
-.more img{width:44px;height:44px;border-radius:10px;flex:none} .more span{font-weight:600;line-height:1.3}
-.cta{margin-top:40px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel);text-align:center}
-.cta p{margin:0 0 8px}
-footer{color:var(--muted);font-size:15px;margin-top:40px}
+.play{position:absolute;left:50%;top:50%;width:68px;height:48px;transform:translate(-50%,-50%);border-radius:16px;background:var(--play-bg);transition:background-color .15s ease-out}
+.play::after{content:"";position:absolute;left:28px;top:50%;transform:translateY(-50%);border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--play-ink)}
+.yt:hover .play,.yt:focus-visible .play{background:var(--play-hot)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:12px;list-style:none;padding:0}
+.more li{margin:0;max-width:none} .more a{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text)}
+.more a:hover{border-color:var(--accent)}
+.more img{width:44px;height:44px;border-radius:12px;flex:none} .more span{font-weight:600;line-height:1.3}
+.cta{margin-top:40px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);text-align:center}
+.cta p{margin:0 auto 8px}
+footer{color:var(--muted);font-size:15px;margin-top:40px} footer p{margin:0 0 8px} footer a{white-space:nowrap}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 24px}
+.files{list-style:none;padding:0;margin:0 0 16px} .files li{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){.btn,.play{transition:none}.btn:active{transform:none}}
 </style>
 </head>
 <body>
@@ -135,15 +151,15 @@ footer{color:var(--muted);font-size:15px;margin-top:40px}
 <h2>What it is</h2>
 <p>You are a storm cloud. Steer it with one thumb, and lightning strikes nearby invaders by itself. Your rain leaves puddles, invaders standing in water are wet, and bolts leap much further between wet invaders, so one strike can chain through a whole swarm.</p>
 
-<h2>What's different</h2>
+<h2>What’s different</h2>
 <ul>
 <li>One-thumb controls: you steer, and the lightning fires by itself.</li>
 <li>Rain makes puddles, wet invaders conduct, and one strike can chain through the crowd.</li>
 <li>Runs last about 4 minutes. Survive the storm, or beat the boss that arrives at 3:00.</li>
 <li>3 bosses, the Sun, the Giant Fan and the Iceberg, each with a weakness that makes it take triple damage.</li>
-<li>5 clouds to unlock, from Drizzle to Thunderhead, across 3 arenas: Farmland, City Rooftops and Stormy Coast.</li>
+<li>5 clouds to earn, from Drizzle to Thunderhead, across 3 arenas: Farmland, City Rooftops and Stormy Coast.</li>
 <li>11 upgrades, 4 combos and 3 evolutions (Flood Arc, Supercell, Blizzard), with the recipes shown on the cards.</li>
-<li>Plays offline. No purchases, no energy timers, and everything unlocks by playing.</li>
+<li>Plays offline. No purchases, no energy timers, and everything is earned by playing.</li>
 </ul>
 
 <h2>Facts</h2>
@@ -151,7 +167,7 @@ footer{color:var(--muted);font-size:15px;margin-top:40px}
 <tr><th>Developer</th><td>Sanoj Technologies, a solo developer in India</td></tr>
 <tr><th>Platform</th><td>Android 7.0 or later</td></tr>
 <tr><th>Released</th><td>November 2026</td></tr>
-<tr><th>Model</th><td>No purchases; everything unlocks by playing</td></tr>
+<tr><th>Model</th><td>No purchases; everything is earned by playing</td></tr>
 <tr><th>Rating</th><td>Everyone (ESRB: mild fantasy violence)</td></tr>
 <tr><th>Language</th><td>English</td></tr>
 <tr><th>Offline</th><td>Plays offline</td></tr>
@@ -172,23 +188,23 @@ footer{color:var(--muted);font-size:15px;margin-top:40px}
 </div>
 
 <h2>Logo and art</h2>
-<p><a href="icon-512.png">Icon, 512x512 PNG</a> &middot; <a href="feature-graphic.png">Feature graphic, 1024x500 PNG</a></p>
+<ul class="files"><li><a href="icon-512.png">Icon, 512x512 PNG</a></li><li><a href="feature-graphic.png">Feature graphic, 1024x500 PNG</a></li></ul>
 <img class="wide" src="feature-graphic.jpg" srcset="feature-graphic-512.jpg 512w, feature-graphic.jpg 1024w" sizes="(max-width: 880px) calc(100vw - 32px), 848px" alt="Storm Cloud: Chain Lightning feature graphic" width="1024" height="500" loading="lazy">
 
 <div class="cta"><p><strong>Storm Cloud: Chain Lightning</strong> is available on Google Play for Android.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.stormcloud&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="press-storm-cloud-play-bottom">Get it on Google Play</a></div>
 
 <h2>More apps by Sanoj Technologies</h2>
 <ul class="more">
-<li><a href="/offline-compressor/press/"><img src="/offline-compressor/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Offline PDF &amp; Photo Compressor</span></a></li>
-<li><a href="/minutely/press/"><img src="/minutely/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Minutely: AI Notes &amp; MOM Maker</span></a></li>
-<li><a href="/sortlock/press/"><img src="/sortlock/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Sortlock: Ball Sort Puzzle</span></a></li>
-<li><a href="/daily-clear/press/"><img src="/daily-clear/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Daily Clear</span></a></li>
-<li><a href="/tilt-push/press/"><img src="/tilt-push/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Tilt Push</span></a></li>
+<li><a href="/offline-compressor/press/"><img src="../../offline-compressor/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Offline PDF &amp; Photo Compressor</span></a></li>
+<li><a href="/minutely/press/"><img src="../../minutely/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Minutely: AI Notes &amp; MOM Maker</span></a></li>
+<li><a href="/sortlock/press/"><img src="../../sortlock/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Sortlock: Ball Sort Puzzle</span></a></li>
+<li><a href="/daily-clear/press/"><img src="../../daily-clear/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Daily Clear</span></a></li>
+<li><a href="/tilt-push/press/"><img src="../../tilt-push/press/icon-128.png" alt="" width="44" height="44" loading="lazy"><span>Tilt Push</span></a></li>
 </ul>
 
 <h2>Contact</h2>
 <p>Manoj, Sanoj Technologies: <a href="mailto:contact@sanojtechnologies.com">contact@sanojtechnologies.com</a></p>
-<footer>All images and video show the real game. <a href="/">Sanoj Technologies</a> &middot; <a href="/press/">All press kits</a> &middot; <a href="/privacy.html">Privacy</a></footer>
+<footer><p>All images and video show the real game.</p><p class="links"><a href="/">Sanoj Technologies</a><a href="/press/">All press kits</a><a href="/privacy.html">Privacy</a></p></footer>
 </main>
 <script>
 (function(){var s=document.createElement('script');s.type='module';s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',JSON.stringify({token:'54eec4ca55f14407903cc0e5da73ca10'}));document.body.appendChild(s);})();

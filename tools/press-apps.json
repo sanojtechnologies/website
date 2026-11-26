@@ -20,7 +20,7 @@
       "All compression happens on the phone: no account, no uploads, and it works without internet.",
       "Turns several photos into one PDF, with the pages dragged into order.",
       "Compresses many files at once in the background, with progress in a notification. An interrupted batch can be resumed.",
-      "If a file can't get smaller, it keeps your original instead of handing back a bigger copy.",
+      "If a file can’t get smaller, it keeps your original instead of handing back a bigger copy.",
       "Removes location and camera details from photos. This can be switched off.",
       "Handles password-protected PDFs. You enter the password, and the compressed copy is saved without it."
     ],
@@ -55,7 +55,7 @@
       ]
     ],
     "notes": [
-      "Good to know: compressed PDFs are rebuilt from page images, so their text can't be selected or searched, and photos are saved as JPG."
+      "Good to know: compressed PDFs are rebuilt from page images, so their text can’t be selected or searched, and photos are saved as JPG."
     ],
     "date_published": "2025-12-26",
     "content_rating": "Everyone",
@@ -119,17 +119,17 @@
     "lead": "Press kit. Meeting notes written on your phone: record, transcribe and summarise with nothing uploaded.",
     "hub_line": "Record a meeting and get the transcript and minutes, on the phone.",
     "what_it_is": [
-      "Tap Record when the meeting starts and Stop when it ends. Minutely writes the full transcript, tells the speakers apart and writes the notes on your phone, in the background, even after you close the app. A notification tells you when they're ready.",
-      "Minutely needs Android 10 or later and a phone with at least 6 GB of memory. It works in English only. Record only with everyone's consent."
+      "Tap Record when the meeting starts and Stop when it ends. Minutely writes the full transcript, tells the speakers apart and writes the notes on your phone, in the background, even after you close the app. A notification tells you when they’re ready.",
+      "Minutely needs Android 10 or later and a phone with at least 6 GB of memory. It works in English only. Record only with everyone’s consent."
     ],
     "bullets": [
       "Recording, transcript and notes stay on the phone. No account, no sign-up, no upload.",
       "Works offline, even in flight mode.",
-      "Speaker labels: name each voice once in \"Who was speaking?\" and the notes use the names.",
+      "Speaker labels: name each voice once in “Who was speaking?” and the notes use the names.",
       "Three notes styles: Executive summary, Quick standup and Action checklist, each with key decisions and action items with owners.",
       "Works in the background: notes are written after you stop, even if the app is closed. Phone calls pause the recording, and it resumes afterwards.",
       "Live captions while you record with the screen on.",
-      "Teach it names and terms so they're spelled right, then search every transcript and note."
+      "Teach it names and terms so they’re spelled right, then search every transcript and note."
     ],
     "facts": [
       [
@@ -166,7 +166,7 @@
       ]
     ],
     "notes": [
-      "Record only with everyone's consent."
+      "Record only with everyone’s consent."
     ],
     "date_published": "2026-10-20",
     "content_rating": "Everyone",
@@ -237,7 +237,7 @@
       "Every level is checked by a solver, so it can always be won.",
       "Every level has a par. On almost every level it is the proven minimum.",
       "On almost every board, the game tells you when a move has left you stuck, and how many moves back is still winnable.",
-      "Color locks, \"1st/2nd/3rd\" order locks, mystery balls and tall vials.",
+      "Color locks, “1st/2nd/3rd” order locks, mystery balls and tall vials.",
       "One daily puzzle, the same for everyone.",
       "Every color also has its own symbol, for color-blind players. No timers, no account."
     ],
@@ -347,7 +347,7 @@
     "lead": "Press kit. A daily block puzzle you solve rather than survive, by a solo developer in India.",
     "hub_line": "One block puzzle a day, with every piece on show.",
     "what_it_is": [
-      "Daily Clear is a block puzzle you solve, not one you survive. Each day there's one board and a small set of pieces, all on show from the start. Place every piece so that rows and columns clear and nothing is left on the board."
+      "Daily Clear is a block puzzle you solve, not one you survive. Each day there’s one board and a small set of pieces, all on show from the start. Place every piece so that rows and columns clear and nothing is left on the board."
     ],
     "bullets": [
       "Every puzzle can be solved. Each one is built backwards from an empty board, so a solution always exists.",
@@ -424,7 +424,7 @@
         "thumb": "shot-05-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Home after solving the day's puzzle"
+        "alt": "Home after solving the day’s puzzle"
       },
       {
         "file": "shot-06.jpg",
@@ -465,9 +465,9 @@
       "Rain makes puddles, wet invaders conduct, and one strike can chain through the crowd.",
       "Runs last about 4 minutes. Survive the storm, or beat the boss that arrives at 3:00.",
       "3 bosses, the Sun, the Giant Fan and the Iceberg, each with a weakness that makes it take triple damage.",
-      "5 clouds to unlock, from Drizzle to Thunderhead, across 3 arenas: Farmland, City Rooftops and Stormy Coast.",
+      "5 clouds to earn, from Drizzle to Thunderhead, across 3 arenas: Farmland, City Rooftops and Stormy Coast.",
       "11 upgrades, 4 combos and 3 evolutions (Flood Arc, Supercell, Blizzard), with the recipes shown on the cards.",
-      "Plays offline. No purchases, no energy timers, and everything unlocks by playing."
+      "Plays offline. No purchases, no energy timers, and everything is earned by playing."
     ],
     "facts": [
       [
@@ -484,7 +484,7 @@
       ],
       [
         "Model",
-        "No purchases; everything unlocks by playing"
+        "No purchases; everything is earned by playing"
       ],
       [
         "Rating",
@@ -572,7 +572,7 @@
     ],
     "bullets": [
       "The floor always tips the next way round: left, up, right, down. The top line says which way the next push sends the boxes, and an outline shows where each will stop.",
-      "You're part of the puzzle: a sliding box stops when it reaches you.",
+      "You’re part of the puzzle: a sliding box stops when it reaches you.",
       "A grey stone that never slides, so you can put a wall where you need one.",
       "80 levels, each checked by computer to be finishable, each showing the fewest pushes it can be done in.",
       "A new daily level every day, the same for everyone.",

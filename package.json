@@ -4,7 +4,7 @@
   "private": true,
   "description": "Static marketing site for Sanoj Technologies",
   "scripts": {
-    "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --minify",
+    "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --minify && node tools/stamp-css.mjs",
     "watch:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --watch"
   },
   "devDependencies": {
