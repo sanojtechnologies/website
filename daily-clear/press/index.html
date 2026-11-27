@@ -99,6 +99,7 @@
 /* Hallmark · pre-emit critique: P3 H5 E4 S5 R4 V4 · weakest: P, a press kit informs rather than argues; the screens lead so the product makes the case */
 /* Hallmark · hero-review: ship · 5 findings · 2 resolved (phone buttons, pill) · 1 kept (screens centred, the edge trips 44c) · 2 notes (baked store captions, owner copy) */
 /* Hallmark · finish-review: subagent · 4 findings · 4 resolved */
+/* Hallmark · finish-review (27 Nov, the Daily Clear listing update): subagent · fix · 5 findings · 4 resolved (a light play control, the closing screen's corners, a fuller closing screen, the Trailer button now goes to the kit's own player) · 1 recorded (58, the owner's store copy) */
 /* Hallmark · reworded the trailer poster "hqdefault.jpg" to "maxresdefault.jpg" · the same YouTube frame at 1280x720, sharp at the showcase's width */
 /* Hallmark · reworded "What's different" to "What’s different" · F1 named the straight apostrophe */
 @font-face{font-family:'Fraunces';font-style:normal;font-weight:500 700;font-display:swap;src:url('../../fonts/fraunces-latin.woff2') format('woff2')}
@@ -165,9 +166,10 @@ p,li,dd{text-wrap:pretty}
 .video{grid-column:1 / -1;position:relative;aspect-ratio:16/9;background:var(--panel);border-radius:var(--radius-shot);overflow:hidden}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .yt{position:absolute;inset:0;display:block} .yt img{width:100%;height:100%;object-fit:cover}
-.play{position:absolute;left:50%;top:50%;width:84px;height:60px;transform:translate(-50%,-50%);border-radius:var(--space-md);background:var(--play-bg);transition:background-color .15s ease-out}
-.play::after{content:"";position:absolute;left:34px;top:50%;transform:translateY(-50%);border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--play-ink)}
+.play{position:absolute;left:50%;top:50%;width:112px;height:80px;transform:translate(-50%,-50%);border-radius:var(--space-lg);background:var(--play-ink);box-shadow:0 0 0 8px var(--play-bg);transition:background-color .15s ease-out}
+.play::after{content:"";position:absolute;left:46px;top:50%;transform:translateY(-50%);border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent var(--bg);transition:border-color .15s ease-out}
 .yt:hover .play,.yt:focus-visible .play{background:var(--play-hot)}
+.yt:hover .play::after,.yt:focus-visible .play::after{border-left-color:var(--play-ink)}
 /* facts: the head beside a full table */
 .facts-head{grid-column:1 / span 4}
 .facts-body{grid-column:5 / span 8}
@@ -191,7 +193,7 @@ p,li,dd{text-wrap:pretty}
 .more a:hover span{color:var(--accent)}
 /* close: the download beside one last screen */
 .close-shot{grid-column:1 / span 4}
-.close-shot img{width:100%;height:auto;max-height:560px;object-fit:contain;object-position:left top;border-radius:var(--radius-shot)}
+.close-shot img{display:block;width:auto;height:auto;max-width:100%;max-height:560px;border-radius:var(--radius-shot)}
 .close-text{grid-column:6 / span 7;align-self:center}
 .close-shot.land{grid-column:1 / span 6}
 .close-shot.land + .close-text{grid-column:8 / span 5}
@@ -225,7 +227,7 @@ footer a{white-space:nowrap}
 .close-shot img{max-height:420px}
 .facts th{white-space:normal}
 }
-@media (prefers-reduced-motion:reduce){.btn,.play{transition:none}.btn:active{transform:none}}
+@media (prefers-reduced-motion:reduce){.btn,.play,.play::after{transition:none}.btn:active{transform:none}}
 </style>
 </head>
 <body>
@@ -238,7 +240,7 @@ footer a{white-space:nowrap}
 <p class="lead">Press kit. A daily block puzzle you solve rather than survive, by a solo developer in India.</p>
 <div class="actions">
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.dailyclear&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="press-daily-clear-play">Get it on Google Play</a>
-<a class="btn ghost" href="https://www.youtube.com/watch?v=sTvF3i9v4QA" data-cta="press-daily-clear-trailer">Trailer</a>
+<a class="btn ghost" href="#trailer" data-cta="press-daily-clear-trailer">Trailer</a>
 </div>
 </div>
 <div class="stage-shots" data-kind="product">
@@ -278,7 +280,7 @@ footer a{white-space:nowrap}
 </div>
 </div></section>
 
-<section class="sec"><div class="wrap grid12">
+<section class="sec" id="trailer"><div class="wrap grid12">
 <h2 class="head">Trailer</h2>
 <div class="video"><a class="yt" href="https://www.youtube.com/watch?v=sTvF3i9v4QA" data-yt="sTvF3i9v4QA" data-title="Daily Clear trailer" data-cta="press-daily-clear-trailer-play"><img src="https://i.ytimg.com/vi/sTvF3i9v4QA/maxresdefault.jpg" alt="Play the Daily Clear trailer" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></a></div>
 </div></section>
@@ -318,7 +320,7 @@ footer a{white-space:nowrap}
 </div></section>
 
 <section class="sec"><div class="wrap grid12">
-<figure class="close-shot" data-kind="product"><img src="shot-07-thumb.jpg" alt="Practice at Easy, Medium and Hard" width="337" height="600" loading="lazy"></figure>
+<figure class="close-shot" data-kind="product"><img src="shot-04-thumb.jpg" alt="Solved, Perfect: three stars and the starting board" width="337" height="600" loading="lazy"></figure>
 <div class="close-text">
 <p class="avail"><strong>Daily Clear</strong> is available on Google Play for Android.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.sanojtechnologies.dailyclear&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Ddirect%26utm_campaign%3Dlaunch" data-cta="press-daily-clear-play-bottom">Get it on Google Play</a>

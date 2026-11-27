@@ -42,6 +42,7 @@ STYLE = """/* Hallmark · shape: Stage-and-rail product kit (custom fingerprint)
 /* Hallmark · pre-emit critique: P3 H5 E4 S5 R4 V4 · weakest: P, a press kit informs rather than argues; the screens lead so the product makes the case */
 /* Hallmark · hero-review: ship · 5 findings · 2 resolved (phone buttons, pill) · 1 kept (screens centred, the edge trips 44c) · 2 notes (baked store captions, owner copy) */
 /* Hallmark · finish-review: subagent · 4 findings · 4 resolved */
+/* Hallmark · finish-review (27 Nov, the Daily Clear listing update): subagent · fix · 5 findings · 4 resolved (a light play control, the closing screen's corners, a fuller closing screen, the Trailer button now goes to the kit's own player) · 1 recorded (58, the owner's store copy) */
 /* Hallmark · reworded the trailer poster "hqdefault.jpg" to "maxresdefault.jpg" · the same YouTube frame at 1280x720, sharp at the showcase's width */
 /* Hallmark · reworded "What's different" to "What\u2019s different" · F1 named the straight apostrophe */
 @font-face{font-family:'Fraunces';font-style:normal;font-weight:500 700;font-display:swap;src:url('/fonts/fraunces-latin.woff2') format('woff2')}
@@ -108,9 +109,10 @@ p,li,dd{text-wrap:pretty}
 .video{grid-column:1 / -1;position:relative;aspect-ratio:16/9;background:var(--panel);border-radius:var(--radius-shot);overflow:hidden}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .yt{position:absolute;inset:0;display:block} .yt img{width:100%;height:100%;object-fit:cover}
-.play{position:absolute;left:50%;top:50%;width:84px;height:60px;transform:translate(-50%,-50%);border-radius:var(--space-md);background:var(--play-bg);transition:background-color .15s ease-out}
-.play::after{content:"";position:absolute;left:34px;top:50%;transform:translateY(-50%);border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--play-ink)}
+.play{position:absolute;left:50%;top:50%;width:112px;height:80px;transform:translate(-50%,-50%);border-radius:var(--space-lg);background:var(--play-ink);box-shadow:0 0 0 8px var(--play-bg);transition:background-color .15s ease-out}
+.play::after{content:"";position:absolute;left:46px;top:50%;transform:translateY(-50%);border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent var(--bg);transition:border-color .15s ease-out}
 .yt:hover .play,.yt:focus-visible .play{background:var(--play-hot)}
+.yt:hover .play::after,.yt:focus-visible .play::after{border-left-color:var(--play-ink)}
 /* facts: the head beside a full table */
 .facts-head{grid-column:1 / span 4}
 .facts-body{grid-column:5 / span 8}
@@ -134,7 +136,7 @@ p,li,dd{text-wrap:pretty}
 .more a:hover span{color:var(--accent)}
 /* close: the download beside one last screen */
 .close-shot{grid-column:1 / span 4}
-.close-shot img{width:100%;height:auto;max-height:560px;object-fit:contain;object-position:left top;border-radius:var(--radius-shot)}
+.close-shot img{display:block;width:auto;height:auto;max-width:100%;max-height:560px;border-radius:var(--radius-shot)}
 .close-text{grid-column:6 / span 7;align-self:center}
 .close-shot.land{grid-column:1 / span 6}
 .close-shot.land + .close-text{grid-column:8 / span 5}
@@ -168,7 +170,7 @@ footer a{white-space:nowrap}
 .close-shot img{max-height:420px}
 .facts th{white-space:normal}
 }
-@media (prefers-reduced-motion:reduce){.btn,.play{transition:none}.btn:active{transform:none}}
+@media (prefers-reduced-motion:reduce){.btn,.play,.play::after{transition:none}.btn:active{transform:none}}
 """
 
 BEACON = f"""<script>
@@ -258,7 +260,7 @@ def page(a):
     w(f'<h1>{e(a["h1"])}</h1>\n<p class="lead">{e(a["lead"])}</p>\n<div class="actions">')
     w(f'<a class="btn" href="{e(play_url(a))}" data-cta="press-{slug}-play">Get it on Google Play</a>')
     if a.get("youtube_id"):
-        w(f'<a class="btn ghost" href="https://www.youtube.com/watch?v={a["youtube_id"]}" data-cta="press-{slug}-trailer">Trailer</a>')
+        w(f'<a class="btn ghost" href="#trailer" data-cta="press-{slug}-trailer">Trailer</a>')
     w('</div>\n</div>')
     w('<div class="stage-shots' + (' land' if land else '') + '" data-kind="product">')
     for i, sh in enumerate(shots[:2]):
@@ -285,7 +287,7 @@ def page(a):
     # trailer
     if a.get("youtube_id"):
         yt = a["youtube_id"]
-        w(f'\n<section class="sec"><div class="wrap grid12">\n<h2 class="head">Trailer</h2>')
+        w(f'\n<section class="sec" id="trailer"><div class="wrap grid12">\n<h2 class="head">Trailer</h2>')
         w(f'<div class="video"><a class="yt" href="https://www.youtube.com/watch?v={yt}" data-yt="{yt}" data-title="{e(a["name"])} trailer" data-cta="press-{slug}-trailer-play">'
           f'<img src="https://i.ytimg.com/vi/{yt}/maxresdefault.jpg" alt="Play the {e(a["name"])} trailer" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></a></div>')
         w('</div></section>')
@@ -314,7 +316,7 @@ def page(a):
     w('</ul>\n</div></section>')
 
     # close: the download beside one last screen, then contact
-    last = shots[-1]
+    last = shots[a.get("close_shot", len(shots)) - 1]
     w('\n<section class="sec"><div class="wrap grid12">')
     w(f'<figure class="close-shot{' land' if land else ''}" data-kind="product"><img src="{last["thumb"]}" alt="{e(last["alt"])}" width="{last["tw"]}" height="{last["th"]}" loading="lazy"></figure>')
     w(f'<div class="close-text">\n<p class="avail"><strong>{e(a["name"])}</strong> is available on Google Play for Android.</p>')

@@ -76,6 +76,7 @@
 /* Hallmark · pre-emit critique: P3 H5 E4 S5 R4 V4 · weakest: P, a press kit informs rather than argues; the screens lead so the product makes the case */
 /* Hallmark · hero-review: ship · 5 findings · 2 resolved (phone buttons, pill) · 1 kept (screens centred, the edge trips 44c) · 2 notes (baked store captions, owner copy) */
 /* Hallmark · finish-review: subagent · 4 findings · 4 resolved */
+/* Hallmark · finish-review (27 Nov, the Daily Clear listing update): subagent · fix · 5 findings · 4 resolved (a light play control, the closing screen's corners, a fuller closing screen, the Trailer button now goes to the kit's own player) · 1 recorded (58, the owner's store copy) */
 /* Hallmark · dismissed 77 · the hub is an index of six press kits: the list is the page, then the footer with the press contact */
 /* Hallmark · waive 78 · the hub's h2s are its six app names, one per index row at title size, under a 60px head · six rows of app names must fit one screen as the hub's Index hero */
 /* Hallmark · reworded the trailer poster "hqdefault.jpg" to "maxresdefault.jpg" · the same YouTube frame at 1280x720, sharp at the showcase's width */
@@ -144,9 +145,10 @@ p,li,dd{text-wrap:pretty}
 .video{grid-column:1 / -1;position:relative;aspect-ratio:16/9;background:var(--panel);border-radius:var(--radius-shot);overflow:hidden}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .yt{position:absolute;inset:0;display:block} .yt img{width:100%;height:100%;object-fit:cover}
-.play{position:absolute;left:50%;top:50%;width:84px;height:60px;transform:translate(-50%,-50%);border-radius:var(--space-md);background:var(--play-bg);transition:background-color .15s ease-out}
-.play::after{content:"";position:absolute;left:34px;top:50%;transform:translateY(-50%);border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--play-ink)}
+.play{position:absolute;left:50%;top:50%;width:112px;height:80px;transform:translate(-50%,-50%);border-radius:var(--space-lg);background:var(--play-ink);box-shadow:0 0 0 8px var(--play-bg);transition:background-color .15s ease-out}
+.play::after{content:"";position:absolute;left:46px;top:50%;transform:translateY(-50%);border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent var(--bg);transition:border-color .15s ease-out}
 .yt:hover .play,.yt:focus-visible .play{background:var(--play-hot)}
+.yt:hover .play::after,.yt:focus-visible .play::after{border-left-color:var(--play-ink)}
 /* facts: the head beside a full table */
 .facts-head{grid-column:1 / span 4}
 .facts-body{grid-column:5 / span 8}
@@ -170,7 +172,7 @@ p,li,dd{text-wrap:pretty}
 .more a:hover span{color:var(--accent)}
 /* close: the download beside one last screen */
 .close-shot{grid-column:1 / span 4}
-.close-shot img{width:100%;height:auto;max-height:560px;object-fit:contain;object-position:left top;border-radius:var(--radius-shot)}
+.close-shot img{display:block;width:auto;height:auto;max-width:100%;max-height:560px;border-radius:var(--radius-shot)}
 .close-text{grid-column:6 / span 7;align-self:center}
 .close-shot.land{grid-column:1 / span 6}
 .close-shot.land + .close-text{grid-column:8 / span 5}
@@ -204,7 +206,7 @@ footer a{white-space:nowrap}
 .close-shot img{max-height:420px}
 .facts th{white-space:normal}
 }
-@media (prefers-reduced-motion:reduce){.btn,.play{transition:none}.btn:active{transform:none}}
+@media (prefers-reduced-motion:reduce){.btn,.play,.play::after{transition:none}.btn:active{transform:none}}
 .hub-hero{padding-block:var(--space-xl) var(--space-lg)}.hub-head{padding-bottom:var(--space-lg)}.hub-head h1{grid-column:1 / span 6;font-size:var(--text-display-s);line-height:1.05;letter-spacing:-0.025em}.hub-head .head-note{grid-column:7 / span 6}.apps{list-style:none;padding:0;border-bottom:1px solid var(--line)}.apps li{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap-columns);row-gap:var(--space-sm);align-items:center;padding-block:var(--space-md);border-top:1px solid var(--line)}.apps .who{grid-column:1 / span 5;display:flex;gap:var(--space-md);align-items:center}.apps img{width:64px;height:64px;border-radius:var(--space-md);flex:none}.apps h2{font-size:var(--text-title);line-height:1.25}.apps p{grid-column:6 / span 4;color:var(--muted)}.apps .links{grid-column:10 / span 3;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:var(--space-xs) var(--space-lg);font-weight:600}.apps .links a{white-space:nowrap}.hub-contact h2{font-size:var(--text-title);margin-bottom:var(--space-xs)}.hub-contact p{color:var(--muted);font-size:var(--text-lead)}footer{margin-top:var(--space-xl)}footer .wrap{align-items:end}@media (max-width:60rem){.hub-head h1,.hub-head .head-note,.apps .who,.apps p,.apps .links{grid-column:1 / -1}.apps .links{justify-content:flex-start}.apps li{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
