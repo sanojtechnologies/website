@@ -308,7 +308,7 @@
         "thumb": "phone-02-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Dead-end notice",
+        "alt": "Dead end? Know how far back",
         "hero": "phone-02-hero.jpg",
         "hw": 675,
         "hh": 1200
@@ -325,21 +325,35 @@
         "thumb": "phone-04-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "A color lock opening"
+        "alt": "Finishing a color opens its lock"
       },
       {
         "file": "phone-05.png",
         "thumb": "phone-05-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Order locks"
+        "alt": "Choose your order"
+      },
+      {
+        "file": "phone-06.png",
+        "thumb": "phone-06-thumb.jpg",
+        "tw": 337,
+        "th": 600,
+        "alt": "Reveal the mystery"
+      },
+      {
+        "file": "phone-07.png",
+        "thumb": "phone-07-thumb.jpg",
+        "tw": 337,
+        "th": 600,
+        "alt": "Ball themes earned with stars"
       },
       {
         "file": "phone-08.png",
         "thumb": "phone-08-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "The Daily puzzle"
+        "alt": "A new Daily puzzle every day"
       }
     ],
     "feature_graphic": {
