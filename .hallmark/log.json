@@ -1,0 +1,95 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Long Document",
+  "theme": "brand",
+  "axes": "dark/roman-serif/chromatic-green",
+  "hero": "Banner",
+  "nav": "edge-aligned",
+  "footer": "colophon",
+  "imagery": "none",
+  "entry": "none",
+  "sections": [
+   "Banner",
+   "Index rail + reading column",
+   "Close"
+  ],
+  "signature": "the policy read as one calm column with its ten sections indexed beside it",
+  "waived": [
+   "77",
+   "78"
+  ],
+  "prompt": "privacy policy, legal text verbatim",
+  "fingerprint": "Inline with the body|Single column|Hairline|Solid|None|None",
+  "date": "2026-11-26"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Stage-and-rail product kit",
+  "theme": "brand",
+  "axes": "dark/roman-serif/chromatic-per-app",
+  "hero": "Stage",
+  "nav": "floating pill",
+  "footer": "colophon block",
+  "imagery": "screenshots (the apps own)",
+  "entry": "none",
+  "sections": [
+   "Stage hero",
+   "Split + full-width list",
+   "Rail",
+   "Showcase (trailer)",
+   "Table (facts)",
+   "Split (art)",
+   "Row of five",
+   "Close beside last screen"
+  ],
+  "signature": "the app own screens, large on the first screen and all of them in a rail of full-size downloads",
+  "waived": [
+   "78"
+  ],
+  "prompt": "press kits for six Android apps and games, job: try",
+  "fingerprint": "Hanging|Asymmetric spans|Hairline|Solid|Tightly cropped to the grid|None",
+  "date": "2026-11-26"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Index-led hire page",
+  "theme": "brand",
+  "hero": "Index",
+  "nav": "edge-aligned",
+  "footer": "colophon",
+  "imagery": "app icons only",
+  "sections": [
+   "Index hero",
+   "Grid (services)",
+   "Statement band",
+   "Steps",
+   "Table",
+   "Grid (apps)",
+   "Rows (FAQ)",
+   "Band close"
+  ],
+  "signature": "the three packages are the hero, each one tap to its own pre-filled WhatsApp chat",
+  "waived": [],
+  "prompt": "career coaching for tech engineers, hire by WhatsApp, plus six Android apps",
+  "fingerprint": "Hanging|Asymmetric spans|Hairline|Solid|None|Fade-up stagger",
+  "date": "2026-11-26"
+ },
+ {
+  "mode": "redesign",
+  "depth": "polish",
+  "scope": "site",
+  "genre": "editorial",
+  "prompt": "career coaching site for tech engineers, with press kits for six Android apps and two digital visiting cards",
+  "waived": [
+   "47c"
+  ],
+  "date": "2026-11-26"
+ }
+]

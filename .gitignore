@@ -1,2 +1,6 @@
 node_modules/
 .DS_Store
+
+# Hallmark: screenshots are regenerated on every run; keep only the design log
+.hallmark/*
+!.hallmark/log.json
