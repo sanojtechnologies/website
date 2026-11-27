@@ -595,8 +595,8 @@
   },
   {
     "slug": "tilt-push",
-    "name": "Tilt Push",
-    "h1": "Tilt Push",
+    "name": "Tilt Push: Push Box Puzzle",
+    "h1": "Tilt Push: Push Box Puzzle",
     "package": "com.sanojtechnologies.tiltpush",
     "is_game": true,
     "genre": "Puzzle",
@@ -604,20 +604,20 @@
     "os": "Android 7.0+",
     "accent": "#f6a845",
     "accent_ink": "#2b1600",
-    "meta_description": "Press kit for Tilt Push, a calm box-pushing puzzle for Android where every push tips the floor. 80 levels and a daily level.",
-    "lead": "Press kit. A calm box-pushing puzzle where every push tips the floor, by a solo developer in India.",
+    "meta_description": "Press kit for Tilt Push, a push box puzzle for Android where every push tips the floor. 80 levels and a new daily level.",
+    "lead": "Press kit. A calm push box puzzle where every push tips the floor, by a solo developer in India.",
     "hub_line": "Push a box and the whole floor tips. 80 levels and a daily level.",
     "what_it_is": [
-      "Push a box one square and the whole floor tips a quarter turn. Every box then slides until a wall, another box or you stop it. Rest every box on a ring to finish the level."
+      "Tilt Push is a push box puzzle with one twist. Push a box one square and the whole floor tips a quarter turn. Every box then slides until a wall, another box or you stop it. Rest every box on a ring to finish the level."
     ],
     "bullets": [
       "The floor always tips the next way round: left, up, right, down. The top line says which way the next push sends the boxes, and an outline shows where each will stop.",
       "You’re part of the puzzle: a sliding box stops when it reaches you.",
-      "A grey stone that never slides, so you can put a wall where you need one.",
-      "80 levels, each checked by computer to be finishable, each showing the fewest pushes it can be done in.",
+      "A grey stone moves only when you push it and never slides, so you can put a wall where you need one.",
+      "80 levels, from gentle to properly hard, each checked by computer to be finishable and showing the fewest pushes it can be done in.",
       "A new daily level every day, the same for everyone.",
-      "No timer and no lives, with unlimited undo. The game tells you when a level can no longer be finished.",
-      "Works offline, with no account. Progress stays on the device."
+      "No timer and no lives, with unlimited undo. If a level can no longer be finished, the game says so and points to Undo.",
+      "Works offline, with no account. Progress stays on the device and in your own Android backup, and a short hands-on lesson shows how to play."
     ],
     "facts": [
       [
@@ -634,7 +634,7 @@
       ],
       [
         "Model",
-        "Supported by ads, shown only after a finished level; one optional purchase removes full-screen ads and makes every Hint free"
+        "Supported by ads, shown only after a finished level: never in the lesson or the first ten levels, never because you were stuck, and at most once every three minutes. The first Hint on each level needs no ad; another comes with an ad you choose to watch. One optional purchase removes full-screen ads and makes every Hint free"
       ],
       [
         "Download size",
@@ -712,6 +712,7 @@
       "w": 1024,
       "h": 500
     },
-    "footer_note": "Screenshots show the real game."
+    "footer_note": "Screenshots show the real game.",
+    "youtube_id": "8cFs9noJByw"
   }
 ]
