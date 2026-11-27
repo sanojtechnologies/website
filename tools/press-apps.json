@@ -365,16 +365,17 @@
     "lead": "Press kit. A daily block puzzle you solve rather than survive, by a solo developer in India.",
     "hub_line": "One block puzzle a day, with every piece on show.",
     "what_it_is": [
-      "Daily Clear is a block puzzle you solve, not one you survive. Each day there’s one board and a small set of pieces, all on show from the start. Place every piece so that rows and columns clear and nothing is left on the board."
+      "Daily Clear is a block puzzle you solve, not one you survive. Each day brings one board and a small set of pieces, all on show from the start. Drag a piece into place, or tap it and then tap the board: full rows and columns clear. Empty the board and the day is yours."
     ],
     "bullets": [
-      "Every puzzle can be solved. Each one is built backwards from an empty board, so a solution always exists.",
-      "Every piece is shown from the start: no surprise pieces, and nothing is dealt to make you lose.",
-      "The same daily puzzle for everyone. You can share your result as text with a picture of the starting board, and it never gives the solution away.",
-      "Difficulty rises through the week: gentle on Monday and Tuesday, thinking a few pieces ahead by the weekend.",
-      "No timer and no lives. Undo as often as you like. Solving with no undos earns a Perfect.",
-      "Endless practice puzzles at Easy, Medium and Hard, which never touch your streak.",
-      "Works offline, with no account. Progress stays on the device."
+      "Every puzzle can be solved: each is built backwards from an empty board. No surprise pieces, and nothing is dealt to make you lose.",
+      "The same daily puzzle for everyone. Share your result as text with a picture of the starting board; it never gives the solution away.",
+      "Gentle on Monday and Tuesday, thinking a few pieces ahead by the weekend.",
+      "No timer and no lives. Undo as often as you like; no undos earns a Perfect and three stars. If you want, the game tells you when the pieces left can no longer clear the board.",
+      "A streak for consecutive days, with played, solved and perfect counts. The last seven dailies stay open in Missed days and never change your streak.",
+      "A path of 90 more puzzles in Easy, Medium and Hard packs, each with up to three stars. Stars earn new board colours.",
+      "Endless practice at Easy, Medium and Hard. Neither the path nor practice touches your streak.",
+      "Works offline, with no account. Progress stays on the device and in your own Android backup. Dark and light themes, an optional daily reminder and a short hands-on lesson."
     ],
     "facts": [
       [
@@ -391,7 +392,7 @@
       ],
       [
         "Model",
-        "Supported by ads, shown only after a solve; one optional purchase removes them"
+        "Supported by ads, shown only after a solve, never because you were stuck, and at most one a day from the daily puzzle. One optional purchase removes them and opens every past daily"
       ],
       [
         "Rating",
@@ -414,7 +415,7 @@
         "thumb": "shot-01-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Placing a piece to fill a column",
+        "alt": "Home with the day solved and the puzzle path at 6 of 90",
         "hero": "shot-01-hero.jpg",
         "hw": 675,
         "hh": 1200
@@ -424,7 +425,7 @@
         "thumb": "shot-02-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "The daily puzzle with all pieces on show",
+        "alt": "Placing a piece to fill a row",
         "hero": "shot-02-hero.jpg",
         "hw": 675,
         "hh": 1200
@@ -434,25 +435,32 @@
         "thumb": "shot-03-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "A harder weekend-style puzzle with five pieces"
+        "alt": "The puzzle path, with up to three stars a puzzle"
       },
       {
         "file": "shot-04.jpg",
         "thumb": "shot-04-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Solved, Perfect: three stars"
+        "alt": "Solved, Perfect: three stars and the starting board"
       },
       {
         "file": "shot-05.jpg",
         "thumb": "shot-05-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Home after solving the day’s puzzle"
+        "alt": "A hard weekend puzzle with five pieces"
       },
       {
         "file": "shot-06.jpg",
         "thumb": "shot-06-thumb.jpg",
+        "tw": 337,
+        "th": 600,
+        "alt": "The daily puzzle with every piece on show"
+      },
+      {
+        "file": "shot-07.jpg",
+        "thumb": "shot-07-thumb.jpg",
         "tw": 337,
         "th": 600,
         "alt": "Practice at Easy, Medium and Hard"
@@ -464,7 +472,8 @@
       "w": 1024,
       "h": 500
     },
-    "footer_note": "Screenshots show the real game."
+    "footer_note": "Screenshots show the real game.",
+    "youtube_id": "sTvF3i9v4QA"
   },
   {
     "slug": "storm-cloud",
