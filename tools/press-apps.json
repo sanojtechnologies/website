@@ -596,7 +596,21 @@
         "thumb": "shot-06-thumb.jpg",
         "tw": 720,
         "th": 405,
+        "alt": "A Downpour floods the city rooftops as the lightning rods surge"
+      },
+      {
+        "file": "shot-07.png",
+        "thumb": "shot-07-thumb.jpg",
+        "tw": 720,
+        "th": 405,
         "alt": "Choosing an upgrade: Hail, Forked lightning, Thunderclap"
+      },
+      {
+        "file": "shot-08.png",
+        "thumb": "shot-08-thumb.jpg",
+        "tw": 720,
+        "th": 405,
+        "alt": "Cloud colours and permanent upgrades, bought with rain"
       }
     ],
     "feature_graphic": {
@@ -605,7 +619,8 @@
       "w": 1024,
       "h": 500
     },
-    "footer_note": "All images and video show the real game."
+    "footer_note": "All images and video show the real game.",
+    "close_shot": 7
   },
   {
     "slug": "tilt-push",
