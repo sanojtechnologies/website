@@ -13,11 +13,19 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
       - name: Install dependencies
-        run: npm ci
+        run: |
+          npm ci
+          python3 -m pip install -r requirements-dev.txt
 
       - name: Rebuild stylesheet
         run: npm run build:css
@@ -31,3 +39,16 @@ jobs:
 
       - name: Check local asset references
         run: python3 tools/check-assets.py
+
+      # Each suite fails by itself below 100% coverage. Do not lower this: see .claude/CLAUDE.md.
+      - name: JavaScript unit tests (100% coverage)
+        run: npm run test:js:unit
+
+      - name: JavaScript integration tests in Chrome (100% coverage)
+        run: npm run test:js:integration
+
+      - name: Python unit and integration tests (100% coverage)
+        run: npm run test:py
+
+      - name: Fail if tests changed the repository
+        run: test -z "$(git status --porcelain)"

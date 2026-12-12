@@ -5,9 +5,17 @@
   "description": "Static marketing site for Sanoj Technologies",
   "scripts": {
     "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --minify && node tools/stamp-css.mjs",
-    "watch:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --watch"
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --watch",
+    "test:js:unit": "node tests/js/unit/run.mjs",
+    "test:js:integration": "node tests/js/integration/run.mjs",
+    "test:js": "npm run test:js:unit && npm run test:js:integration",
+    "test:py": "bash tests/python/run.sh",
+    "test": "npm run test:js && npm run test:py"
   },
   "devDependencies": {
+    "c8": "12.0.0",
+    "jsdom": "27.4.0",
+    "puppeteer-core": "26.1.0",
     "tailwindcss": "3.4.17"
   }
 }

@@ -17,10 +17,8 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "tools", "press-apps.json")
 SITE = "https://sanojtechnologies.com"
 CF_TOKEN = "54eec4ca55f14407903cc0e5da73ca10"
-apps = json.load(open(DATA))
 
 e = html.escape
 
@@ -181,7 +179,7 @@ document.addEventListener('click',function(ev){{var y=ev.target.closest('a.yt');
 </script>"""
 
 
-def page(a):
+def page(a, apps):
     slug = a["slug"]
     url = f"{SITE}/{slug}/press/"
     title = f"{a['name']} for Android: press kit | Sanoj Technologies"
@@ -331,7 +329,7 @@ def page(a):
     return "\n".join(out)
 
 
-def hub():
+def hub(apps):
     url = f"{SITE}/press/"
     desc = "Press kits for the Android apps and games by Sanoj Technologies: facts, screenshots, icons, feature graphics and trailers."
     ld = {
@@ -394,10 +392,19 @@ def hub():
     return "\n".join(out)
 
 
-for a in apps:
-    d = os.path.join(ROOT, a["slug"], "press")
-    os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, "index.html"), "w").write(page(a))
-os.makedirs(os.path.join(ROOT, "press"), exist_ok=True)
-open(os.path.join(ROOT, "press", "index.html"), "w").write(hub())
-print("wrote", len(apps), "kits + hub")
+def main(root=ROOT):
+    with open(os.path.join(root, "tools", "press-apps.json"), encoding="utf-8") as fh:
+        apps = json.load(fh)
+    for a in apps:
+        d = os.path.join(root, a["slug"], "press")
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as fh:
+            fh.write(page(a, apps))
+    os.makedirs(os.path.join(root, "press"), exist_ok=True)
+    with open(os.path.join(root, "press", "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(hub(apps))
+    print("wrote", len(apps), "kits + hub")
+
+
+if __name__ == "__main__":
+    main()

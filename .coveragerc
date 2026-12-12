@@ -1,0 +1,21 @@
+[run]
+branch = True
+parallel = True
+patch = subprocess
+# the integration runner process itself executes no tool code; its children do
+disable_warnings = no-data-collected
+# Measure only the tool scripts. A path pattern (not 'source = tools') so that subprocesses
+# running a temporary copy of the repo are measured too; [paths] maps them back.
+include =
+    */tools/*.py
+
+[paths]
+# Subprocess runs execute temporary copies of the tools; map them back to the repo files.
+tools =
+    tools/
+    */tools/
+
+[report]
+fail_under = 100
+show_missing = True
+precision = 0
