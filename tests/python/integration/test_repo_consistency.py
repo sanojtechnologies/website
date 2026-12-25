@@ -33,6 +33,12 @@ class PressAssetTests(unittest.TestCase):
                 for k in (("tw", "th") + (("hw", "hh") if "hero" in s else ())):
                     self.assertIsInstance(s[k], int, f"{a['slug']} shot {i + 1} {k}")
 
+    def test_published_screenshot_label_matches_the_files(self):
+        for a in apps():
+            with open(os.path.join(REPO, a["slug"], "press", "index.html"), encoding="utf-8") as fh:
+                label = re.search(r"for the full-size (\w+)\.", fh.read()).group(1)
+            self.assertEqual({s["file"].rsplit(".", 1)[1].upper() for s in a["screenshots"]}, {label}, a["slug"])
+
     def test_slugs_unique_and_close_shot_in_range(self):
         data = apps()
         slugs = [a["slug"] for a in data]

@@ -276,7 +276,7 @@ def page(a, apps):
     w('</ul>\n</div></section>')
 
     # screenshots: the rail
-    w('\n<section class="sec"><div class="wrap">\n<div class="grid12"><h2 class="head">Screenshots</h2><p class="head-note">Select a screenshot for the full-size PNG.</p></div>')
+    w(f'\n<section class="sec"><div class="wrap">\n<div class="grid12"><h2 class="head">Screenshots</h2><p class="head-note">Select a screenshot for the full-size {shots[0]["file"].rsplit(".", 1)[1].upper()}.</p></div>')
     w(f'<div class="rail' + (' land' if land else '') + f'" role="region" aria-label="{e(a["name"])} screenshots" tabindex="0">')
     for sh in shots:
         w(f'<figure data-kind="product"><a href="{sh["file"]}"><img src="{sh["thumb"]}" alt="{e(sh["alt"])}" width="{sh["tw"]}" height="{sh["th"]}" loading="lazy"></a><figcaption>{e(sh["alt"])}</figcaption></figure>')

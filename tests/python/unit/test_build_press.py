@@ -345,6 +345,13 @@ class MainTests(unittest.TestCase):
             self.assertEqual(out.getvalue(), "wrote 1 kits + hub\n")
             self.assertTrue(os.path.exists(os.path.join(d, "alpha", "press", "index.html")))
 
+    def test_screenshot_label_names_the_real_file_type(self):
+        for ext, label in (("png", "PNG"), ("jpg", "JPG")):
+            app = make_app()
+            for shot in app["screenshots"]:
+                shot["file"] = shot["file"].rsplit(".", 1)[0] + "." + ext
+            self.assertIn(f"Select a screenshot for the full-size {label}.</p>", bp.page(app, [app]))
+
     def test_module_constants(self):
         self.assertEqual(bp.ROOT, REPO)
         self.assertEqual(bp.ROOT, os.path.dirname(TOOLS))
