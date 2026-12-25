@@ -366,8 +366,8 @@
   },
   {
     "slug": "daily-clear",
-    "name": "Daily Clear",
-    "h1": "Daily Clear",
+    "name": "Daily Clear: Block Puzzle",
+    "h1": "Daily Clear: Block Puzzle",
     "package": "com.sanojtechnologies.dailyclear",
     "is_game": true,
     "genre": "Puzzle",
@@ -385,10 +385,12 @@
       "Every puzzle can be solved: each is built backwards from an empty board. No surprise pieces, and nothing is dealt to make you lose.",
       "The same daily puzzle for everyone. Share your result as text with a picture of the starting board; it never gives the solution away.",
       "Gentle on Monday and Tuesday, thinking a few pieces ahead by the weekend.",
-      "No timer and no lives. Undo as often as you like; no undos earns a Perfect and three stars. If you want, the game tells you when the pieces left can no longer clear the board.",
-      "A streak for consecutive days, with played, solved and perfect counts. The last seven dailies stay open in Missed days and never change your streak.",
-      "A path of 90 more puzzles in Easy, Medium and Hard packs, each with up to three stars. Stars earn new board colours.",
+      "The daily puzzle, the path and practice have no timer and no lives. Undo as often as you like; no undos earns a Perfect and three stars. If you want, the game tells you when the pieces left can no longer clear the board.",
+      "A streak for consecutive days, with played, solved and perfect counts. Seven days in a row earn a streak freeze, which covers a missed day. The last seven dailies stay open in Missed days and never change your streak.",
+      "A path of 270 more puzzles in nine packs, from Easy to Mythic, each puzzle with up to three stars. Stars earn new board colours.",
       "Endless practice at Easy, Medium and Hard. Neither the path nor practice touches your streak.",
+      "Clear Sprint, an optional race: empty as many boards as you can in two minutes, or pick another kind, including one with no clock. It never touches your streak or your stars.",
+      "Challenge a friend with a short code: they play the same puzzle or boards and see who won. No account needed.",
       "Works offline, with no account. Progress stays on the device and in your own Android backup. Dark and light themes, an optional daily reminder and a short hands-on lesson."
     ],
     "facts": [
@@ -429,7 +431,7 @@
         "thumb": "shot-01-thumb.jpg",
         "tw": 337,
         "th": 600,
-        "alt": "Home with the day solved and the puzzle path at 6 of 90",
+        "alt": "Home with the day solved, the puzzle path and Clear Sprint",
         "hero": "shot-01-hero.jpg",
         "hw": 675,
         "hh": 1200
@@ -478,6 +480,13 @@
         "tw": 337,
         "th": 600,
         "alt": "Practice at Easy, Medium and Hard"
+      },
+      {
+        "file": "shot-08.jpg",
+        "thumb": "shot-08-thumb.jpg",
+        "tw": 337,
+        "th": 600,
+        "alt": "Clear Sprint: timed runs, Race 10, and a calm sprint with no clock"
       }
     ],
     "feature_graphic": {
